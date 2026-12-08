@@ -1,0 +1,22 @@
+product_line,country,market_sales,line_sales_share,market_rank
+Classic Cars,USA,1197382.14,0.330440,1
+Classic Cars,Spain,436515.93,0.120465,2
+Classic Cars,France,377960.65,0.104305,3
+Motorcycles,USA,463077.14,0.426828,1
+Motorcycles,France,198701.84,0.183148,2
+Motorcycles,Australia,84583.19,0.077962,3
+Planes,USA,242236.62,0.290894,1
+Planes,Italy,103732.88,0.124570,2
+Planes,France,88434.03,0.106198,3
+Ships,USA,144141.15,0.258954,1
+Ships,Spain,85732.13,0.154020,2
+Ships,UK,65252.74,0.117228,3
+Trains,USA,51456.15,0.293983,1
+Trains,Spain,33568.82,0.191788,2
+Trains,France,15497.03,0.088539,3
+Trucks and Buses,USA,365457.33,0.385096,1
+Trucks and Buses,Spain,142413.27,0.150066,2
+Trucks and Buses,Singapore,83657.70,0.088153,3
+Vintage Cars,USA,568453.73,0.345949,1
+Vintage Cars,Spain,182445.95,0.111033,2
+Vintage Cars,France,151655.92,0.092295,3

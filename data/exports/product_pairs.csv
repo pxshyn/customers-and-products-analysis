@@ -1,0 +1,1384 @@
+code_a,product_a,code_b,product_b,shared_orders,orders_a,orders_b,b_given_a,a_given_b
+S18_2957,1934 Ford V8 Coupe,S18_3136,18th Century Vintage Horse Carriage,26,27,27,0.9630,0.9630
+S32_4485,1974 Ducati 350 Mk3 Desmo,S50_4713,2002 Yamaha YZR M1,26,27,27,0.9630,0.9630
+S10_2016,1996 Moto Guzzi 1100i,S18_2625,1936 Harley Davidson El Knucklehead,25,27,27,0.9259,0.9259
+S12_1099,1968 Ford Mustang,S12_3990,1970 Plymouth Hemi Cuda,25,26,26,0.9615,0.9615
+S18_2319,1964 Mercedes Tour Bus,S18_3232,1992 Ferrari 360 Spider red,25,26,50,0.9615,0.5000
+S24_2360,1982 Ducati 900 Monster,S32_4485,1974 Ducati 350 Mk3 Desmo,25,27,27,0.9259,0.9259
+S50_1341,1930 Buick Marquette Phaeton,S700_1691,American Airlines: B767-300,25,25,25,1.0000,1.0000
+S10_1949,1952 Alpine Renault 1300,S18_1097,1940 Ford Pickup Truck,24,27,26,0.8889,0.9231
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_1578,1997 BMW R 1100 S,24,27,27,0.8889,0.8889
+S12_4473,1957 Chevy Pickup,S18_2238,1998 Chrysler Plymouth Prowler,24,27,27,0.8889,0.8889
+S12_4675,1969 Dodge Charger,S18_1889,1948 Porsche 356-A Roadster,24,26,26,0.9231,0.9231
+S18_1342,1937 Lincoln Berline,S18_1367,1936 Mercedes-Benz 500K Special Roadster,24,27,27,0.8889,0.8889
+S18_2325,1932 Model A Ford J-Coupe,S24_1937,1939 Chevrolet Deluxe Coupe,24,26,26,0.9231,0.9231
+S18_3278,1969 Dodge Super Bee,S18_3482,1976 Ford Gran Torino,24,27,27,0.8889,0.8889
+S18_4721,1957 Corvette Convertible,S24_4620,1961 Chevrolet Impala,24,27,27,0.8889,0.8889
+S24_1444,1970 Dodge Coronet,S24_4048,1992 Porsche Cayenne Turbo Silver,24,27,26,0.8889,0.9231
+S24_2360,1982 Ducati 900 Monster,S50_4713,2002 Yamaha YZR M1,24,27,27,0.8889,0.8889
+S24_2840,1958 Chevy Corvette Limited Edition,S32_2509,1954 Greyhound Scenicruiser,24,27,27,0.8889,0.8889
+S24_3949,Corsair F4U ( Bird Cage),S700_4002,American Airlines: MD-11S,24,25,25,0.9600,0.9600
+S10_2016,1996 Moto Guzzi 1100i,S10_4698,2003 Harley-Davidson Eagle Drag Bike,23,27,27,0.8519,0.8519
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S18_2625,1936 Harley Davidson El Knucklehead,23,27,27,0.8519,0.8519
+S12_1108,2001 Ferrari Enzo,S12_3891,1969 Ford Falcon,23,26,26,0.8846,0.8846
+S12_4473,1957 Chevy Pickup,S24_2840,1958 Chevy Corvette Limited Edition,23,27,27,0.8519,0.8519
+S18_1129,1993 Mazda RX-7,S18_1984,1995 Honda Civic,23,25,25,0.9200,0.9200
+S18_2238,1998 Chrysler Plymouth Prowler,S24_1444,1970 Dodge Coronet,23,27,27,0.8519,0.8519
+S18_2949,1913 Ford Model T Speedster,S18_3136,18th Century Vintage Horse Carriage,23,27,27,0.8519,0.8519
+S18_3232,1992 Ferrari 360 Spider red,S24_2840,1958 Chevy Corvette Limited Edition,23,50,27,0.4600,0.8519
+S18_3482,1976 Ford Gran Torino,S24_3371,1971 Alpine Renault 1600s,23,27,26,0.8519,0.8846
+S18_3782,1957 Vespa GS150,S18_4721,1957 Corvette Convertible,23,27,27,0.8519,0.8519
+S18_4668,1939 Cadillac Limousine,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,23,26,26,0.8846,0.8846
+S24_2766,1949 Jaguar XK 120,S24_3191,1969 Chevrolet Camaro Z28,23,23,23,1.0000,1.0000
+S24_2841,1900s Vintage Bi-Plane,S24_3420,1937 Horch 930V Limousine,23,24,24,0.9583,0.9583
+S24_2972,1982 Lamborghini Diablo,S24_3856,1956 Porsche 356A Coupe,23,25,26,0.9200,0.8846
+S24_4048,1992 Porsche Cayenne Turbo Silver,S50_1392,Diamond T620 Semi-Skirted Tanker,23,26,27,0.8846,0.8519
+S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,S700_2824,1982 Camaro Z28,23,26,26,0.8846,0.8846
+S700_2047,HMS Bounty,S72_1253,Boeing X-32A JSF,23,24,24,0.9583,0.9583
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_1578,1997 BMW R 1100 S,22,27,27,0.8148,0.8148
+S10_1949,1952 Alpine Renault 1300,S18_2949,1913 Ford Model T Speedster,22,27,27,0.8148,0.8148
+S10_4962,1962 LanciaA Delta 16V,S18_4600,1940s Ford truck,22,25,25,0.8800,0.8800
+S12_1099,1968 Ford Mustang,S12_3380,1968 Dodge Charger,22,26,26,0.8462,0.8462
+S12_1666,1958 Setra Bus,S18_1097,1940 Ford Pickup Truck,22,26,26,0.8462,0.8462
+S12_3380,1968 Dodge Charger,S12_3990,1970 Plymouth Hemi Cuda,22,26,26,0.8462,0.8462
+S18_2319,1964 Mercedes Tour Bus,S24_2840,1958 Chevy Corvette Limited Edition,22,26,27,0.8462,0.8148
+S18_2581,P-51-D Mustang,S24_1785,1928 British Royal Navy Airplane,22,24,24,0.9167,0.9167
+S18_2625,1936 Harley Davidson El Knucklehead,S24_1578,1997 BMW R 1100 S,22,27,27,0.8148,0.8148
+S18_2795,1928 Mercedes-Benz SSK,S24_2022,1938 Cadillac V-16 Presidential Limousine,22,26,26,0.8462,0.8462
+S18_2949,1913 Ford Model T Speedster,S18_2957,1934 Ford V8 Coupe,22,27,27,0.8148,0.8148
+S18_3140,1903 Ford Model A,S18_3259,Collectable Wooden Train,22,24,24,0.9167,0.9167
+S18_3232,1992 Ferrari 360 Spider red,S32_2509,1954 Greyhound Scenicruiser,22,50,27,0.4400,0.8148
+S18_4522,1904 Buick Runabout,S24_2011,18th century schooner,22,25,24,0.8800,0.9167
+S24_1444,1970 Dodge Coronet,S50_1392,Diamond T620 Semi-Skirted Tanker,22,27,27,0.8148,0.8148
+S24_2300,1962 Volkswagen Microbus,S32_1268,1980’s GM Manhattan Express,22,26,26,0.8462,0.8462
+S24_3151,1912 Ford Model T Delivery Wagon,S700_1138,The Schooner Bluenose,22,24,24,0.9167,0.9167
+S24_4278,1900s Vintage Tri-Plane,S32_4289,1928 Ford Phaeton Deluxe,22,25,25,0.8800,0.8800
+S24_4278,1900s Vintage Tri-Plane,S700_2834,ATA: B757-300,22,25,26,0.8800,0.8462
+S32_2206,1982 Ducati 996 R,S32_4485,1974 Ducati 350 Mk3 Desmo,22,27,27,0.8148,0.8148
+S700_2466,America West Airlines B757-200,S700_4002,American Airlines: MD-11S,22,25,25,0.8800,0.8800
+S10_1678,1969 Harley Davidson Ultimate Chopper,S10_4698,2003 Harley-Davidson Eagle Drag Bike,21,27,27,0.7778,0.7778
+S10_1678,1969 Harley Davidson Ultimate Chopper,S12_2823,2002 Suzuki XREO,21,27,27,0.7778,0.7778
+S12_1099,1968 Ford Mustang,S24_3371,1971 Alpine Renault 1600s,21,26,26,0.8077,0.8077
+S12_3990,1970 Plymouth Hemi Cuda,S24_3371,1971 Alpine Renault 1600s,21,26,26,0.8077,0.8077
+S12_4473,1957 Chevy Pickup,S18_2319,1964 Mercedes Tour Bus,21,27,26,0.7778,0.8077
+S18_1889,1948 Porsche 356-A Roadster,S24_3856,1956 Porsche 356A Coupe,21,26,26,0.8077,0.8077
+S18_2238,1998 Chrysler Plymouth Prowler,S50_1392,Diamond T620 Semi-Skirted Tanker,21,27,27,0.7778,0.7778
+S18_2319,1964 Mercedes Tour Bus,S32_2509,1954 Greyhound Scenicruiser,21,26,27,0.8077,0.7778
+S18_2625,1936 Harley Davidson El Knucklehead,S24_2000,1960 BSA Gold Star DBD34,21,27,28,0.7778,0.7500
+S18_2870,1999 Indy 500 Monte Carlo SS,S18_3685,1948 Porsche Type 356 Roadster,21,23,22,0.9130,0.9545
+S18_3029,1999 Yamaha Speed Boat,S18_3856,1941 Chevrolet Special Deluxe Cabriolet,21,22,24,0.9545,0.8750
+S18_3278,1969 Dodge Super Bee,S24_3371,1971 Alpine Renault 1600s,21,27,26,0.7778,0.8077
+S18_3482,1976 Ford Gran Torino,S18_4721,1957 Corvette Convertible,21,27,27,0.7778,0.7778
+S18_3782,1957 Vespa GS150,S32_2206,1982 Ducati 996 R,21,27,27,0.7778,0.7778
+S24_1046,1970 Chevy Chevelle SS 454,S24_3432,2002 Chevy Corvette,21,22,23,0.9545,0.9130
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_2022,1938 Cadillac V-16 Presidential Limousine,21,26,26,0.8077,0.8077
+S24_2360,1982 Ducati 900 Monster,S32_2206,1982 Ducati 996 R,21,27,27,0.7778,0.7778
+S24_2766,1949 Jaguar XK 120,S24_3432,2002 Chevy Corvette,21,23,23,0.9130,0.9130
+S24_3191,1969 Chevrolet Camaro Z28,S24_3432,2002 Chevy Corvette,21,23,23,0.9130,0.9130
+S24_3420,1937 Horch 930V Limousine,S700_2047,HMS Bounty,21,24,24,0.8750,0.8750
+S24_3949,Corsair F4U ( Bird Cage),S700_2466,America West Airlines B757-200,21,25,25,0.8400,0.8400
+S32_1374,1997 BMW F650 ST,S700_2834,ATA: B757-300,21,26,26,0.8077,0.8077
+S32_2206,1982 Ducati 996 R,S50_4713,2002 Yamaha YZR M1,21,27,27,0.7778,0.7778
+S32_4289,1928 Ford Phaeton Deluxe,S50_1341,1930 Buick Marquette Phaeton,21,25,25,0.8400,0.8400
+S32_4289,1928 Ford Phaeton Deluxe,S700_1691,American Airlines: B767-300,21,25,25,0.8400,0.8400
+S32_4289,1928 Ford Phaeton Deluxe,S700_2834,ATA: B757-300,21,25,26,0.8400,0.8077
+S50_1341,1930 Buick Marquette Phaeton,S700_3167,F/A 18 Hornet 1/72,21,25,24,0.8400,0.8750
+S700_1691,American Airlines: B767-300,S700_3167,F/A 18 Hornet 1/72,21,25,24,0.8400,0.8750
+S700_3962,The Queen Mary,S72_3212,Pont Yacht,21,22,22,0.9545,0.9545
+S10_1949,1952 Alpine Renault 1300,S12_1666,1958 Setra Bus,20,27,26,0.7407,0.7692
+S10_2016,1996 Moto Guzzi 1100i,S24_1578,1997 BMW R 1100 S,20,27,27,0.7407,0.7407
+S10_2016,1996 Moto Guzzi 1100i,S24_2000,1960 BSA Gold Star DBD34,20,27,28,0.7407,0.7143
+S10_4962,1962 LanciaA Delta 16V,S18_2432,1926 Ford Fire Engine,20,25,26,0.8000,0.7692
+S12_1099,1968 Ford Mustang,S18_3278,1969 Dodge Super Bee,20,26,27,0.7692,0.7407
+S12_1108,2001 Ferrari Enzo,S12_3148,1969 Corvair Monza,20,26,26,0.7692,0.7692
+S12_3148,1969 Corvair Monza,S12_3891,1969 Ford Falcon,20,26,26,0.7692,0.7692
+S12_3380,1968 Dodge Charger,S12_4675,1969 Dodge Charger,20,26,26,0.7692,0.7692
+S12_3990,1970 Plymouth Hemi Cuda,S18_3278,1969 Dodge Super Bee,20,26,27,0.7692,0.7407
+S12_4473,1957 Chevy Pickup,S18_3232,1992 Ferrari 360 Spider red,20,27,50,0.7407,0.4000
+S12_4473,1957 Chevy Pickup,S24_1444,1970 Dodge Coronet,20,27,27,0.7407,0.7407
+S12_4473,1957 Chevy Pickup,S32_2509,1954 Greyhound Scenicruiser,20,27,27,0.7407,0.7407
+S18_1342,1937 Lincoln Berline,S18_2795,1928 Mercedes-Benz SSK,20,27,26,0.7407,0.7692
+S18_1662,1980s Black Hawk Helicopter,S24_2841,1900s Vintage Bi-Plane,20,24,24,0.8333,0.8333
+S18_1749,1917 Grand Touring Sedan,S18_2248,1911 Ford Town Car,20,22,22,0.9091,0.9091
+S18_2238,1998 Chrysler Plymouth Prowler,S24_2840,1958 Chevy Corvette Limited Edition,20,27,27,0.7407,0.7407
+S18_2238,1998 Chrysler Plymouth Prowler,S24_4048,1992 Porsche Cayenne Turbo Silver,20,27,26,0.7407,0.7692
+S18_2432,1926 Ford Fire Engine,S24_2300,1962 Volkswagen Microbus,20,26,26,0.7692,0.7692
+S18_2581,P-51-D Mustang,S24_4278,1900s Vintage Tri-Plane,20,24,25,0.8333,0.8000
+S18_3140,1903 Ford Model A,S700_1938,The Mayflower,20,24,23,0.8333,0.8696
+S18_3232,1992 Ferrari 360 Spider red,S24_2972,1982 Lamborghini Diablo,20,50,25,0.4000,0.8000
+S18_3278,1969 Dodge Super Bee,S18_4721,1957 Corvette Convertible,20,27,27,0.7407,0.7407
+S18_3278,1969 Dodge Super Bee,S24_4620,1961 Chevrolet Impala,20,27,27,0.7407,0.7407
+S18_3320,1917 Maxwell Touring Car,S24_4258,1936 Chrysler Airflow,20,27,27,0.7407,0.7407
+S18_3482,1976 Ford Gran Torino,S24_4620,1961 Chevrolet Impala,20,27,27,0.7407,0.7407
+S18_3782,1957 Vespa GS150,S24_2360,1982 Ducati 900 Monster,20,27,27,0.7407,0.7407
+S18_3782,1957 Vespa GS150,S24_4620,1961 Chevrolet Impala,20,27,27,0.7407,0.7407
+S18_4027,1970 Triumph Spitfire,S50_1514,1962 City of Detroit Streetcar,20,26,26,0.7692,0.7692
+S18_4668,1939 Cadillac Limousine,S700_2824,1982 Camaro Z28,20,26,26,0.7692,0.7692
+S24_1444,1970 Dodge Coronet,S24_2840,1958 Chevy Corvette Limited Edition,20,27,27,0.7407,0.7407
+S24_1785,1928 British Royal Navy Airplane,S24_4278,1900s Vintage Tri-Plane,20,24,25,0.8333,0.8000
+S24_1785,1928 British Royal Navy Airplane,S32_4289,1928 Ford Phaeton Deluxe,20,24,25,0.8333,0.8000
+S24_2000,1960 BSA Gold Star DBD34,S32_1374,1997 BMW F650 ST,20,28,26,0.7143,0.7692
+S24_2766,1949 Jaguar XK 120,S24_2887,1952 Citroen-15CV,20,23,22,0.8696,0.9091
+S24_2841,1900s Vintage Bi-Plane,S700_2047,HMS Bounty,20,24,24,0.8333,0.8333
+S24_2887,1952 Citroen-15CV,S24_3191,1969 Chevrolet Camaro Z28,20,22,23,0.9091,0.8696
+S24_3420,1937 Horch 930V Limousine,S72_1253,Boeing X-32A JSF,20,24,24,0.8333,0.8333
+S24_4620,1961 Chevrolet Impala,S32_2206,1982 Ducati 996 R,20,27,27,0.7407,0.7407
+S32_1268,1980’s GM Manhattan Express,S700_2824,1982 Camaro Z28,20,26,26,0.7692,0.7692
+S700_3505,The Titanic,S700_3962,The Queen Mary,20,22,22,0.9091,0.9091
+S700_3505,The Titanic,S72_3212,Pont Yacht,20,22,22,0.9091,0.9091
+S10_1678,1969 Harley Davidson Ultimate Chopper,S10_2016,1996 Moto Guzzi 1100i,19,27,27,0.7037,0.7037
+S10_4962,1962 LanciaA Delta 16V,S12_1666,1958 Setra Bus,19,25,26,0.7600,0.7308
+S12_1099,1968 Ford Mustang,S18_3482,1976 Ford Gran Torino,19,26,27,0.7308,0.7037
+S12_1108,2001 Ferrari Enzo,S50_1514,1962 City of Detroit Streetcar,19,26,26,0.7308,0.7308
+S12_1666,1958 Setra Bus,S18_4668,1939 Cadillac Limousine,19,26,26,0.7308,0.7308
+S12_1666,1958 Setra Bus,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,19,26,26,0.7308,0.7308
+S12_3148,1969 Corvair Monza,S18_4027,1970 Triumph Spitfire,19,26,26,0.7308,0.7308
+S12_3148,1969 Corvair Monza,S50_1514,1962 City of Detroit Streetcar,19,26,26,0.7308,0.7308
+S12_3380,1968 Dodge Charger,S18_1889,1948 Porsche 356-A Roadster,19,26,26,0.7308,0.7308
+S12_3891,1969 Ford Falcon,S50_1514,1962 City of Detroit Streetcar,19,26,26,0.7308,0.7308
+S12_3990,1970 Plymouth Hemi Cuda,S18_3482,1976 Ford Gran Torino,19,26,27,0.7308,0.7037
+S12_4675,1969 Dodge Charger,S24_3856,1956 Porsche 356A Coupe,19,26,26,0.7308,0.7308
+S18_1097,1940 Ford Pickup Truck,S18_2949,1913 Ford Model T Speedster,19,26,27,0.7308,0.7037
+S18_1097,1940 Ford Pickup Truck,S18_4668,1939 Cadillac Limousine,19,26,26,0.7308,0.7308
+S18_1129,1993 Mazda RX-7,S18_3232,1992 Ferrari 360 Spider red,19,25,50,0.7600,0.3800
+S18_1342,1937 Lincoln Berline,S24_2022,1938 Cadillac V-16 Presidential Limousine,19,27,26,0.7037,0.7308
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_2795,1928 Mercedes-Benz SSK,19,27,26,0.7037,0.7308
+S18_1589,1965 Aston Martin DB5,S18_2870,1999 Indy 500 Monte Carlo SS,19,22,23,0.8636,0.8261
+S18_1589,1965 Aston Martin DB5,S24_1628,1966 Shelby Cobra 427 S/C,19,22,22,0.8636,0.8636
+S18_1662,1980s Black Hawk Helicopter,S24_3420,1937 Horch 930V Limousine,19,24,24,0.7917,0.7917
+S18_1984,1995 Honda Civic,S18_3232,1992 Ferrari 360 Spider red,19,25,50,0.7600,0.3800
+S18_2248,1911 Ford Town Car,S24_3969,1936 Mercedes Benz 500k Roadster,19,22,24,0.8636,0.7917
+S18_2325,1932 Model A Ford J-Coupe,S24_2022,1938 Cadillac V-16 Presidential Limousine,19,26,26,0.7308,0.7308
+S18_2581,P-51-D Mustang,S700_2834,ATA: B757-300,19,24,26,0.7917,0.7308
+S18_2957,1934 Ford V8 Coupe,S18_3320,1917 Maxwell Touring Car,19,27,27,0.7037,0.7037
+S18_2957,1934 Ford V8 Coupe,S24_4258,1936 Chrysler Airflow,19,27,27,0.7037,0.7037
+S18_3136,18th Century Vintage Horse Carriage,S18_3320,1917 Maxwell Touring Car,19,27,27,0.7037,0.7037
+S18_3140,1903 Ford Model A,S18_4522,1904 Buick Runabout,19,24,25,0.7917,0.7600
+S18_3259,Collectable Wooden Train,S18_4522,1904 Buick Runabout,19,24,25,0.7917,0.7600
+S18_3259,Collectable Wooden Train,S700_1938,The Mayflower,19,24,23,0.7917,0.8261
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_2841,1900s Vintage Bi-Plane,19,24,24,0.7917,0.7917
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_2047,HMS Bounty,19,24,24,0.7917,0.7917
+S18_4600,1940s Ford truck,S32_1268,1980’s GM Manhattan Express,19,25,26,0.7600,0.7308
+S18_4933,1957 Ford Thunderbird,S24_2887,1952 Citroen-15CV,19,21,22,0.9048,0.8636
+S24_1046,1970 Chevy Chevelle SS 454,S24_2766,1949 Jaguar XK 120,19,22,23,0.8636,0.8261
+S24_1046,1970 Chevy Chevelle SS 454,S24_3191,1969 Chevrolet Camaro Z28,19,22,23,0.8636,0.8261
+S24_2011,18th century schooner,S72_3212,Pont Yacht,19,24,22,0.7917,0.8636
+S24_2841,1900s Vintage Bi-Plane,S72_1253,Boeing X-32A JSF,19,24,24,0.7917,0.7917
+S24_3151,1912 Ford Model T Delivery Wagon,S700_2610,The USS Constitution Ship,19,24,22,0.7917,0.8636
+S24_3371,1971 Alpine Renault 1600s,S24_4620,1961 Chevrolet Impala,19,26,27,0.7308,0.7037
+S24_4048,1992 Porsche Cayenne Turbo Silver,S32_3207,1950's Chicago Surface Lines Streetcar,19,26,26,0.7308,0.7308
+S24_4278,1900s Vintage Tri-Plane,S50_1341,1930 Buick Marquette Phaeton,19,25,25,0.7600,0.7600
+S24_4278,1900s Vintage Tri-Plane,S700_1691,American Airlines: B767-300,19,25,25,0.7600,0.7600
+S50_1341,1930 Buick Marquette Phaeton,S700_2466,America West Airlines B757-200,19,25,25,0.7600,0.7600
+S700_1691,American Airlines: B767-300,S700_2466,America West Airlines B757-200,19,25,25,0.7600,0.7600
+S700_2466,America West Airlines B757-200,S700_3167,F/A 18 Hornet 1/72,19,25,24,0.7600,0.7917
+S10_1949,1952 Alpine Renault 1300,S18_3136,18th Century Vintage Horse Carriage,18,27,27,0.6667,0.6667
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_2000,1960 BSA Gold Star DBD34,18,27,28,0.6667,0.6429
+S10_4757,1972 Alfa Romeo GTA,S24_3816,1940 Ford Delivery Sedan,18,25,24,0.7200,0.7500
+S12_2823,2002 Suzuki XREO,S24_1578,1997 BMW R 1100 S,18,27,27,0.6667,0.6667
+S12_3380,1968 Dodge Charger,S24_3371,1971 Alpine Renault 1600s,18,26,26,0.6923,0.6923
+S12_3990,1970 Plymouth Hemi Cuda,S12_4675,1969 Dodge Charger,18,26,26,0.6923,0.6923
+S12_4473,1957 Chevy Pickup,S50_1392,Diamond T620 Semi-Skirted Tanker,18,27,27,0.6667,0.6667
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_2022,1938 Cadillac V-16 Presidential Limousine,18,27,26,0.6667,0.6923
+S18_1589,1965 Aston Martin DB5,S18_3685,1948 Porsche Type 356 Roadster,18,22,22,0.8182,0.8182
+S18_1889,1948 Porsche 356-A Roadster,S24_2972,1982 Lamborghini Diablo,18,26,25,0.6923,0.7200
+S18_2238,1998 Chrysler Plymouth Prowler,S18_2319,1964 Mercedes Tour Bus,18,27,26,0.6667,0.6923
+S18_2248,1911 Ford Town Car,S18_2325,1932 Model A Ford J-Coupe,18,22,26,0.8182,0.6923
+S18_2325,1932 Model A Ford J-Coupe,S18_2795,1928 Mercedes-Benz SSK,18,26,26,0.6923,0.6923
+S18_2325,1932 Model A Ford J-Coupe,S24_3969,1936 Mercedes Benz 500k Roadster,18,26,24,0.6923,0.7500
+S18_2581,P-51-D Mustang,S32_4289,1928 Ford Phaeton Deluxe,18,24,25,0.7500,0.7200
+S18_2795,1928 Mercedes-Benz SSK,S24_1937,1939 Chevrolet Deluxe Coupe,18,26,26,0.6923,0.6923
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_1628,1966 Shelby Cobra 427 S/C,18,23,22,0.7826,0.8182
+S18_3029,1999 Yamaha Speed Boat,S24_3816,1940 Ford Delivery Sedan,18,22,24,0.8182,0.7500
+S18_3136,18th Century Vintage Horse Carriage,S24_4258,1936 Chrysler Airflow,18,27,27,0.6667,0.6667
+S18_3232,1992 Ferrari 360 Spider red,S24_1444,1970 Dodge Coronet,18,50,27,0.3600,0.6667
+S18_3232,1992 Ferrari 360 Spider red,S24_3856,1956 Porsche 356A Coupe,18,50,26,0.3600,0.6923
+S18_3782,1957 Vespa GS150,S32_4485,1974 Ducati 350 Mk3 Desmo,18,27,27,0.6667,0.6667
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_3420,1937 Horch 930V Limousine,18,24,24,0.7500,0.7500
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S72_1253,Boeing X-32A JSF,18,24,24,0.7500,0.7500
+S18_4027,1970 Triumph Spitfire,S32_3207,1950's Chicago Surface Lines Streetcar,18,26,26,0.6923,0.6923
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S18_4933,1957 Ford Thunderbird,18,22,21,0.8182,0.8571
+S18_4522,1904 Buick Runabout,S700_1938,The Mayflower,18,25,23,0.7200,0.7826
+S18_4522,1904 Buick Runabout,S72_3212,Pont Yacht,18,25,22,0.7200,0.8182
+S18_4600,1940s Ford truck,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,18,25,26,0.7200,0.6923
+S18_4600,1940s Ford truck,S700_2824,1982 Camaro Z28,18,25,26,0.7200,0.6923
+S18_4721,1957 Corvette Convertible,S24_3371,1971 Alpine Renault 1600s,18,27,26,0.6667,0.6923
+S18_4721,1957 Corvette Convertible,S32_2206,1982 Ducati 996 R,18,27,27,0.6667,0.6667
+S24_1785,1928 British Royal Navy Airplane,S700_2834,ATA: B757-300,18,24,26,0.7500,0.6923
+S24_2011,18th century schooner,S700_3962,The Queen Mary,18,24,22,0.7500,0.8182
+S24_2887,1952 Citroen-15CV,S24_3432,2002 Chevy Corvette,18,22,23,0.8182,0.7826
+S24_4048,1992 Porsche Cayenne Turbo Silver,S32_2509,1954 Greyhound Scenicruiser,18,26,27,0.6923,0.6667
+S24_4278,1900s Vintage Tri-Plane,S32_1374,1997 BMW F650 ST,18,25,26,0.7200,0.6923
+S32_1268,1980’s GM Manhattan Express,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,18,26,26,0.6923,0.6923
+S32_2509,1954 Greyhound Scenicruiser,S50_1392,Diamond T620 Semi-Skirted Tanker,18,27,27,0.6667,0.6667
+S32_3207,1950's Chicago Surface Lines Streetcar,S50_1392,Diamond T620 Semi-Skirted Tanker,18,26,27,0.6923,0.6667
+S32_3207,1950's Chicago Surface Lines Streetcar,S50_1514,1962 City of Detroit Streetcar,18,26,26,0.6923,0.6923
+S32_4289,1928 Ford Phaeton Deluxe,S700_3167,F/A 18 Hornet 1/72,18,25,24,0.7200,0.7500
+S50_1341,1930 Buick Marquette Phaeton,S700_2834,ATA: B757-300,18,25,26,0.7200,0.6923
+S700_1138,The Schooner Bluenose,S700_2610,The USS Constitution Ship,18,24,22,0.7500,0.8182
+S700_1138,The Schooner Bluenose,S700_3505,The Titanic,18,24,22,0.7500,0.8182
+S700_1691,American Airlines: B767-300,S700_2834,ATA: B757-300,18,25,26,0.7200,0.6923
+S10_1678,1969 Harley Davidson Ultimate Chopper,S18_2625,1936 Harley Davidson El Knucklehead,17,27,27,0.6296,0.6296
+S10_1949,1952 Alpine Renault 1300,S18_2957,1934 Ford V8 Coupe,17,27,27,0.6296,0.6296
+S10_1949,1952 Alpine Renault 1300,S18_4668,1939 Cadillac Limousine,17,27,26,0.6296,0.6538
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S12_2823,2002 Suzuki XREO,17,27,27,0.6296,0.6296
+S10_4962,1962 LanciaA Delta 16V,S32_1268,1980’s GM Manhattan Express,17,25,26,0.6800,0.6538
+S12_1099,1968 Ford Mustang,S12_4675,1969 Dodge Charger,17,26,26,0.6538,0.6538
+S12_3380,1968 Dodge Charger,S18_3278,1969 Dodge Super Bee,17,26,27,0.6538,0.6296
+S12_3990,1970 Plymouth Hemi Cuda,S18_1889,1948 Porsche 356-A Roadster,17,26,26,0.6538,0.6538
+S12_4473,1957 Chevy Pickup,S24_2300,1962 Volkswagen Microbus,17,27,26,0.6296,0.6538
+S12_4473,1957 Chevy Pickup,S24_4048,1992 Porsche Cayenne Turbo Silver,17,27,26,0.6296,0.6538
+S18_1129,1993 Mazda RX-7,S24_2972,1982 Lamborghini Diablo,17,25,25,0.6800,0.6800
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_3320,1917 Maxwell Touring Car,17,27,27,0.6296,0.6296
+S18_1662,1980s Black Hawk Helicopter,S18_3856,1941 Chevrolet Special Deluxe Cabriolet,17,24,24,0.7083,0.7083
+S18_1662,1980s Black Hawk Helicopter,S24_3949,Corsair F4U ( Bird Cage),17,24,25,0.7083,0.6800
+S18_1749,1917 Grand Touring Sedan,S18_2325,1932 Model A Ford J-Coupe,17,22,26,0.7727,0.6538
+S18_1749,1917 Grand Touring Sedan,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,17,22,22,0.7727,0.7727
+S18_1749,1917 Grand Touring Sedan,S24_3969,1936 Mercedes Benz 500k Roadster,17,22,24,0.7727,0.7083
+S18_1889,1948 Porsche 356-A Roadster,S18_3232,1992 Ferrari 360 Spider red,17,26,50,0.6538,0.3400
+S18_2238,1998 Chrysler Plymouth Prowler,S18_3232,1992 Ferrari 360 Spider red,17,27,50,0.6296,0.3400
+S18_2238,1998 Chrysler Plymouth Prowler,S32_2509,1954 Greyhound Scenicruiser,17,27,27,0.6296,0.6296
+S18_2248,1911 Ford Town Car,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,17,22,22,0.7727,0.7727
+S18_2248,1911 Ford Town Car,S24_1937,1939 Chevrolet Deluxe Coupe,17,22,26,0.7727,0.6538
+S18_2319,1964 Mercedes Tour Bus,S24_1444,1970 Dodge Coronet,17,26,27,0.6538,0.6296
+S18_2319,1964 Mercedes Tour Bus,S24_2300,1962 Volkswagen Microbus,17,26,26,0.6538,0.6538
+S18_2432,1926 Ford Fire Engine,S18_4600,1940s Ford truck,17,26,25,0.6538,0.6800
+S18_2581,P-51-D Mustang,S32_1374,1997 BMW F650 ST,17,24,26,0.7083,0.6538
+S18_2949,1913 Ford Model T Speedster,S18_3320,1917 Maxwell Touring Car,17,27,27,0.6296,0.6296
+S18_2949,1913 Ford Model T Speedster,S24_4258,1936 Chrysler Airflow,17,27,27,0.6296,0.6296
+S18_3029,1999 Yamaha Speed Boat,S700_2047,HMS Bounty,17,22,24,0.7727,0.7083
+S18_3029,1999 Yamaha Speed Boat,S72_1253,Boeing X-32A JSF,17,22,24,0.7727,0.7083
+S18_3259,Collectable Wooden Train,S24_2011,18th century schooner,17,24,24,0.7083,0.7083
+S18_3482,1976 Ford Gran Torino,S18_3782,1957 Vespa GS150,17,27,27,0.6296,0.6296
+S18_3685,1948 Porsche Type 356 Roadster,S24_1628,1966 Shelby Cobra 427 S/C,17,22,22,0.7727,0.7727
+S18_3782,1957 Vespa GS150,S50_4713,2002 Yamaha YZR M1,17,27,27,0.6296,0.6296
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_3816,1940 Ford Delivery Sedan,17,24,24,0.7083,0.7083
+S18_4522,1904 Buick Runabout,S700_3962,The Queen Mary,17,25,22,0.6800,0.7727
+S18_4721,1957 Corvette Convertible,S24_2360,1982 Ducati 900 Monster,17,27,27,0.6296,0.6296
+S18_4933,1957 Ford Thunderbird,S24_2766,1949 Jaguar XK 120,17,21,23,0.8095,0.7391
+S18_4933,1957 Ford Thunderbird,S24_3191,1969 Chevrolet Camaro Z28,17,21,23,0.8095,0.7391
+S24_1444,1970 Dodge Coronet,S32_2509,1954 Greyhound Scenicruiser,17,27,27,0.6296,0.6296
+S24_1444,1970 Dodge Coronet,S32_3207,1950's Chicago Surface Lines Streetcar,17,27,26,0.6296,0.6538
+S24_1578,1997 BMW R 1100 S,S24_2000,1960 BSA Gold Star DBD34,17,27,28,0.6296,0.6071
+S24_1785,1928 British Royal Navy Airplane,S50_1341,1930 Buick Marquette Phaeton,17,24,25,0.7083,0.6800
+S24_1785,1928 British Royal Navy Airplane,S700_1691,American Airlines: B767-300,17,24,25,0.7083,0.6800
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_3969,1936 Mercedes Benz 500k Roadster,17,26,24,0.6538,0.7083
+S24_2011,18th century schooner,S24_3151,1912 Ford Model T Delivery Wagon,17,24,24,0.7083,0.7083
+S24_2011,18th century schooner,S700_1138,The Schooner Bluenose,17,24,24,0.7083,0.7083
+S24_2011,18th century schooner,S700_1938,The Mayflower,17,24,23,0.7083,0.7391
+S24_2011,18th century schooner,S700_3505,The Titanic,17,24,22,0.7083,0.7727
+S24_2300,1962 Volkswagen Microbus,S700_2824,1982 Camaro Z28,17,26,26,0.6538,0.6538
+S24_2840,1958 Chevy Corvette Limited Edition,S24_4048,1992 Porsche Cayenne Turbo Silver,17,27,26,0.6296,0.6538
+S24_2840,1958 Chevy Corvette Limited Edition,S50_1392,Diamond T620 Semi-Skirted Tanker,17,27,27,0.6296,0.6296
+S24_3151,1912 Ford Model T Delivery Wagon,S700_3505,The Titanic,17,24,22,0.7083,0.7727
+S24_3371,1971 Alpine Renault 1600s,S24_3856,1956 Porsche 356A Coupe,17,26,26,0.6538,0.6538
+S24_3420,1937 Horch 930V Limousine,S24_3949,Corsair F4U ( Bird Cage),17,24,25,0.7083,0.6800
+S24_3949,Corsair F4U ( Bird Cage),S700_3167,F/A 18 Hornet 1/72,17,25,24,0.6800,0.7083
+S24_4278,1900s Vintage Tri-Plane,S700_3167,F/A 18 Hornet 1/72,17,25,24,0.6800,0.7083
+S32_4289,1928 Ford Phaeton Deluxe,S700_2466,America West Airlines B757-200,17,25,25,0.6800,0.6800
+S700_1138,The Schooner Bluenose,S700_3962,The Queen Mary,17,24,22,0.7083,0.7727
+S700_1138,The Schooner Bluenose,S72_3212,Pont Yacht,17,24,22,0.7083,0.7727
+S700_3167,F/A 18 Hornet 1/72,S700_4002,American Airlines: MD-11S,17,24,25,0.7083,0.6800
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_2000,1960 BSA Gold Star DBD34,16,27,28,0.5926,0.5714
+S10_4757,1972 Alfa Romeo GTA,S18_3029,1999 Yamaha Speed Boat,16,25,22,0.6400,0.7273
+S10_4962,1962 LanciaA Delta 16V,S18_1097,1940 Ford Pickup Truck,16,25,26,0.6400,0.6154
+S10_4962,1962 LanciaA Delta 16V,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,16,25,26,0.6400,0.6154
+S10_4962,1962 LanciaA Delta 16V,S700_2824,1982 Camaro Z28,16,25,26,0.6400,0.6154
+S12_1099,1968 Ford Mustang,S18_1889,1948 Porsche 356-A Roadster,16,26,26,0.6154,0.6154
+S12_1666,1958 Setra Bus,S18_4600,1940s Ford truck,16,26,25,0.6154,0.6400
+S12_1666,1958 Setra Bus,S700_2824,1982 Camaro Z28,16,26,26,0.6154,0.6154
+S12_2823,2002 Suzuki XREO,S24_2360,1982 Ducati 900 Monster,16,27,27,0.5926,0.5926
+S12_2823,2002 Suzuki XREO,S32_4485,1974 Ducati 350 Mk3 Desmo,16,27,27,0.5926,0.5926
+S12_2823,2002 Suzuki XREO,S50_4713,2002 Yamaha YZR M1,16,27,27,0.5926,0.5926
+S12_3380,1968 Dodge Charger,S18_3482,1976 Ford Gran Torino,16,26,27,0.6154,0.5926
+S12_3891,1969 Ford Falcon,S18_4027,1970 Triumph Spitfire,16,26,26,0.6154,0.6154
+S12_4675,1969 Dodge Charger,S24_2972,1982 Lamborghini Diablo,16,26,25,0.6154,0.6400
+S18_1097,1940 Ford Pickup Truck,S18_3136,18th Century Vintage Horse Carriage,16,26,27,0.6154,0.5926
+S18_1097,1940 Ford Pickup Truck,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,16,26,26,0.6154,0.6154
+S18_1342,1937 Lincoln Berline,S24_1937,1939 Chevrolet Deluxe Coupe,16,27,26,0.5926,0.6154
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_2957,1934 Ford V8 Coupe,16,27,27,0.5926,0.5926
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_3136,18th Century Vintage Horse Carriage,16,27,27,0.5926,0.5926
+S18_1662,1980s Black Hawk Helicopter,S18_3029,1999 Yamaha Speed Boat,16,24,22,0.6667,0.7273
+S18_1662,1980s Black Hawk Helicopter,S700_2047,HMS Bounty,16,24,24,0.6667,0.6667
+S18_1662,1980s Black Hawk Helicopter,S700_4002,American Airlines: MD-11S,16,24,25,0.6667,0.6400
+S18_1662,1980s Black Hawk Helicopter,S72_1253,Boeing X-32A JSF,16,24,24,0.6667,0.6667
+S18_1749,1917 Grand Touring Sedan,S24_1937,1939 Chevrolet Deluxe Coupe,16,22,26,0.7273,0.6154
+S18_1984,1995 Honda Civic,S18_2870,1999 Indy 500 Monte Carlo SS,16,25,23,0.6400,0.6957
+S18_1984,1995 Honda Civic,S18_3685,1948 Porsche Type 356 Roadster,16,25,22,0.6400,0.7273
+S18_1984,1995 Honda Civic,S24_2972,1982 Lamborghini Diablo,16,25,25,0.6400,0.6400
+S18_2325,1932 Model A Ford J-Coupe,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,16,26,22,0.6154,0.7273
+S18_2432,1926 Ford Fire Engine,S32_1268,1980’s GM Manhattan Express,16,26,26,0.6154,0.6154
+S18_3029,1999 Yamaha Speed Boat,S24_2841,1900s Vintage Bi-Plane,16,22,24,0.7273,0.6667
+S18_3140,1903 Ford Model A,S24_2011,18th century schooner,16,24,24,0.6667,0.6667
+S18_3232,1992 Ferrari 360 Spider red,S24_2300,1962 Volkswagen Microbus,16,50,26,0.3200,0.6154
+S18_3278,1969 Dodge Super Bee,S18_3782,1957 Vespa GS150,16,27,27,0.5926,0.5926
+S18_4027,1970 Triumph Spitfire,S24_1444,1970 Dodge Coronet,16,26,27,0.6154,0.5926
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_2887,1952 Citroen-15CV,16,22,22,0.7273,0.7273
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_3969,1936 Mercedes Benz 500k Roadster,16,22,24,0.7273,0.6667
+S18_4522,1904 Buick Runabout,S700_1138,The Schooner Bluenose,16,25,24,0.6400,0.6667
+S18_4522,1904 Buick Runabout,S700_3505,The Titanic,16,25,22,0.6400,0.7273
+S18_4600,1940s Ford truck,S24_2300,1962 Volkswagen Microbus,16,25,26,0.6400,0.6154
+S18_4933,1957 Ford Thunderbird,S24_1046,1970 Chevy Chevelle SS 454,16,21,22,0.7619,0.7273
+S24_1046,1970 Chevy Chevelle SS 454,S24_2887,1952 Citroen-15CV,16,22,22,0.7273,0.7273
+S24_1785,1928 British Royal Navy Airplane,S700_3167,F/A 18 Hornet 1/72,16,24,24,0.6667,0.6667
+S24_2000,1960 BSA Gold Star DBD34,S700_2834,ATA: B757-300,16,28,26,0.5714,0.6154
+S24_2300,1962 Volkswagen Microbus,S24_2840,1958 Chevy Corvette Limited Edition,16,26,27,0.6154,0.5926
+S24_2360,1982 Ducati 900 Monster,S24_4620,1961 Chevrolet Impala,16,27,27,0.5926,0.5926
+S24_2841,1900s Vintage Bi-Plane,S24_3949,Corsair F4U ( Bird Cage),16,24,25,0.6667,0.6400
+S24_3151,1912 Ford Model T Delivery Wagon,S700_3962,The Queen Mary,16,24,22,0.6667,0.7273
+S24_3151,1912 Ford Model T Delivery Wagon,S72_3212,Pont Yacht,16,24,22,0.6667,0.7273
+S24_3420,1937 Horch 930V Limousine,S700_4002,American Airlines: MD-11S,16,24,25,0.6667,0.6400
+S24_3816,1940 Ford Delivery Sedan,S700_2047,HMS Bounty,16,24,24,0.6667,0.6667
+S24_3816,1940 Ford Delivery Sedan,S72_1253,Boeing X-32A JSF,16,24,24,0.6667,0.6667
+S24_3949,Corsair F4U ( Bird Cage),S50_1341,1930 Buick Marquette Phaeton,16,25,25,0.6400,0.6400
+S24_3949,Corsair F4U ( Bird Cage),S700_1691,American Airlines: B767-300,16,25,25,0.6400,0.6400
+S24_4278,1900s Vintage Tri-Plane,S700_2466,America West Airlines B757-200,16,25,25,0.6400,0.6400
+S24_4620,1961 Chevrolet Impala,S32_4485,1974 Ducati 350 Mk3 Desmo,16,27,27,0.5926,0.5926
+S32_1374,1997 BMW F650 ST,S32_4289,1928 Ford Phaeton Deluxe,16,26,25,0.6154,0.6400
+S50_1341,1930 Buick Marquette Phaeton,S700_4002,American Airlines: MD-11S,16,25,25,0.6400,0.6400
+S700_1691,American Airlines: B767-300,S700_4002,American Airlines: MD-11S,16,25,25,0.6400,0.6400
+S700_2610,The USS Constitution Ship,S700_3505,The Titanic,16,22,22,0.7273,0.7273
+S10_1949,1952 Alpine Renault 1300,S10_4962,1962 LanciaA Delta 16V,15,27,25,0.5556,0.6000
+S10_4757,1972 Alfa Romeo GTA,S18_3856,1941 Chevrolet Special Deluxe Cabriolet,15,25,24,0.6000,0.6250
+S12_1099,1968 Ford Mustang,S24_4620,1961 Chevrolet Impala,15,26,27,0.5769,0.5556
+S12_1108,2001 Ferrari Enzo,S32_3207,1950's Chicago Surface Lines Streetcar,15,26,26,0.5769,0.5769
+S12_1666,1958 Setra Bus,S18_2949,1913 Ford Model T Speedster,15,26,27,0.5769,0.5556
+S12_3380,1968 Dodge Charger,S24_3856,1956 Porsche 356A Coupe,15,26,26,0.5769,0.5769
+S12_3891,1969 Ford Falcon,S18_3140,1903 Ford Model A,15,26,24,0.5769,0.6250
+S12_3891,1969 Ford Falcon,S18_3259,Collectable Wooden Train,15,26,24,0.5769,0.6250
+S12_3990,1970 Plymouth Hemi Cuda,S24_4620,1961 Chevrolet Impala,15,26,27,0.5769,0.5556
+S12_4675,1969 Dodge Charger,S18_3232,1992 Ferrari 360 Spider red,15,26,50,0.5769,0.3000
+S18_1097,1940 Ford Pickup Truck,S18_2957,1934 Ford V8 Coupe,15,26,27,0.5769,0.5556
+S18_1129,1993 Mazda RX-7,S18_3685,1948 Porsche Type 356 Roadster,15,25,22,0.6000,0.6818
+S18_1129,1993 Mazda RX-7,S24_3856,1956 Porsche 356A Coupe,15,25,26,0.6000,0.5769
+S18_1342,1937 Lincoln Berline,S18_3320,1917 Maxwell Touring Car,15,27,27,0.5556,0.5556
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_1937,1939 Chevrolet Deluxe Coupe,15,27,26,0.5556,0.5769
+S18_2319,1964 Mercedes Tour Bus,S18_2432,1926 Ford Fire Engine,15,26,26,0.5769,0.5769
+S18_2319,1964 Mercedes Tour Bus,S50_1392,Diamond T620 Semi-Skirted Tanker,15,26,27,0.5769,0.5556
+S18_2432,1926 Ford Fire Engine,S18_3232,1992 Ferrari 360 Spider red,15,26,50,0.5769,0.3000
+S18_2581,P-51-D Mustang,S50_1341,1930 Buick Marquette Phaeton,15,24,25,0.6250,0.6000
+S18_2581,P-51-D Mustang,S700_1691,American Airlines: B767-300,15,24,25,0.6250,0.6000
+S18_3029,1999 Yamaha Speed Boat,S24_3420,1937 Horch 930V Limousine,15,22,24,0.6818,0.6250
+S18_3232,1992 Ferrari 360 Spider red,S24_4048,1992 Porsche Cayenne Turbo Silver,15,50,26,0.3000,0.5769
+S18_3232,1992 Ferrari 360 Spider red,S50_1392,Diamond T620 Semi-Skirted Tanker,15,50,27,0.3000,0.5556
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_1937,1939 Chevrolet Deluxe Coupe,15,22,26,0.6818,0.5769
+S18_4522,1904 Buick Runabout,S24_3151,1912 Ford Model T Delivery Wagon,15,25,24,0.6000,0.6250
+S18_4600,1940s Ford truck,S18_4668,1939 Cadillac Limousine,15,25,26,0.6000,0.5769
+S18_4668,1939 Cadillac Limousine,S32_1268,1980’s GM Manhattan Express,15,26,26,0.5769,0.5769
+S18_4721,1957 Corvette Convertible,S32_4485,1974 Ducati 350 Mk3 Desmo,15,27,27,0.5556,0.5556
+S18_4933,1957 Ford Thunderbird,S24_3432,2002 Chevy Corvette,15,21,23,0.7143,0.6522
+S24_1046,1970 Chevy Chevelle SS 454,S24_1628,1966 Shelby Cobra 427 S/C,15,22,22,0.6818,0.6818
+S24_1628,1966 Shelby Cobra 427 S/C,S24_3432,2002 Chevy Corvette,15,22,23,0.6818,0.6522
+S24_1785,1928 British Royal Navy Airplane,S32_1374,1997 BMW F650 ST,15,24,26,0.6250,0.5769
+S24_2022,1938 Cadillac V-16 Presidential Limousine,S24_3969,1936 Mercedes Benz 500k Roadster,15,26,24,0.5769,0.6250
+S24_2300,1962 Volkswagen Microbus,S32_2509,1954 Greyhound Scenicruiser,15,26,27,0.5769,0.5556
+S24_2300,1962 Volkswagen Microbus,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,15,26,26,0.5769,0.5769
+S24_2841,1900s Vintage Bi-Plane,S24_3816,1940 Ford Delivery Sedan,15,24,24,0.6250,0.6250
+S24_2841,1900s Vintage Bi-Plane,S700_4002,American Airlines: MD-11S,15,24,25,0.6250,0.6000
+S24_2972,1982 Lamborghini Diablo,S24_3371,1971 Alpine Renault 1600s,15,25,26,0.6000,0.5769
+S24_4620,1961 Chevrolet Impala,S50_4713,2002 Yamaha YZR M1,15,27,27,0.5556,0.5556
+S700_1938,The Mayflower,S72_3212,Pont Yacht,15,23,22,0.6522,0.6818
+S700_2047,HMS Bounty,S700_4002,American Airlines: MD-11S,15,24,25,0.6250,0.6000
+S700_2610,The USS Constitution Ship,S700_3962,The Queen Mary,15,22,22,0.6818,0.6818
+S700_2610,The USS Constitution Ship,S72_3212,Pont Yacht,15,22,22,0.6818,0.6818
+S700_2834,ATA: B757-300,S700_3167,F/A 18 Hornet 1/72,15,26,24,0.5769,0.6250
+S10_1949,1952 Alpine Renault 1300,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,14,27,26,0.5185,0.5385
+S10_2016,1996 Moto Guzzi 1100i,S32_1374,1997 BMW F650 ST,14,27,26,0.5185,0.5385
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S32_1374,1997 BMW F650 ST,14,27,26,0.5185,0.5385
+S10_4757,1972 Alfa Romeo GTA,S700_2047,HMS Bounty,14,25,24,0.5600,0.5833
+S10_4757,1972 Alfa Romeo GTA,S72_1253,Boeing X-32A JSF,14,25,24,0.5600,0.5833
+S10_4962,1962 LanciaA Delta 16V,S24_2300,1962 Volkswagen Microbus,14,25,26,0.5600,0.5385
+S12_1099,1968 Ford Mustang,S18_4721,1957 Corvette Convertible,14,26,27,0.5385,0.5185
+S12_1108,2001 Ferrari Enzo,S18_4027,1970 Triumph Spitfire,14,26,26,0.5385,0.5385
+S12_1666,1958 Setra Bus,S18_2432,1926 Ford Fire Engine,14,26,26,0.5385,0.5385
+S12_3148,1969 Corvair Monza,S32_3207,1950's Chicago Surface Lines Streetcar,14,26,26,0.5385,0.5385
+S12_3891,1969 Ford Falcon,S32_3207,1950's Chicago Surface Lines Streetcar,14,26,26,0.5385,0.5385
+S12_3990,1970 Plymouth Hemi Cuda,S18_4721,1957 Corvette Convertible,14,26,27,0.5385,0.5185
+S18_1129,1993 Mazda RX-7,S18_2870,1999 Indy 500 Monte Carlo SS,14,25,23,0.5600,0.6087
+S18_1342,1937 Lincoln Berline,S18_2325,1932 Model A Ford J-Coupe,14,27,26,0.5185,0.5385
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_2949,1913 Ford Model T Speedster,14,27,27,0.5185,0.5185
+S18_1662,1980s Black Hawk Helicopter,S700_2466,America West Airlines B757-200,14,24,25,0.5833,0.5600
+S18_1889,1948 Porsche 356-A Roadster,S18_3278,1969 Dodge Super Bee,14,26,27,0.5385,0.5185
+S18_1889,1948 Porsche 356-A Roadster,S24_3371,1971 Alpine Renault 1600s,14,26,26,0.5385,0.5385
+S18_1984,1995 Honda Civic,S24_3856,1956 Porsche 356A Coupe,14,25,26,0.5600,0.5385
+S18_2238,1998 Chrysler Plymouth Prowler,S24_2300,1962 Volkswagen Microbus,14,27,26,0.5185,0.5385
+S18_2248,1911 Ford Town Car,S24_2022,1938 Cadillac V-16 Presidential Limousine,14,22,26,0.6364,0.5385
+S18_2319,1964 Mercedes Tour Bus,S24_4048,1992 Porsche Cayenne Turbo Silver,14,26,26,0.5385,0.5385
+S18_2432,1926 Ford Fire Engine,S32_2509,1954 Greyhound Scenicruiser,14,26,27,0.5385,0.5185
+S18_2581,P-51-D Mustang,S700_3167,F/A 18 Hornet 1/72,14,24,24,0.5833,0.5833
+S18_2625,1936 Harley Davidson El Knucklehead,S32_1374,1997 BMW F650 ST,14,27,26,0.5185,0.5385
+S18_3482,1976 Ford Gran Torino,S24_3856,1956 Porsche 356A Coupe,14,27,26,0.5185,0.5385
+S18_3782,1957 Vespa GS150,S24_3371,1971 Alpine Renault 1600s,14,27,26,0.5185,0.5385
+S18_4027,1970 Triumph Spitfire,S24_4048,1992 Porsche Cayenne Turbo Silver,14,26,26,0.5385,0.5385
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_2766,1949 Jaguar XK 120,14,22,23,0.6364,0.6087
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_3191,1969 Chevrolet Camaro Z28,14,22,23,0.6364,0.6087
+S18_4721,1957 Corvette Convertible,S50_4713,2002 Yamaha YZR M1,14,27,27,0.5185,0.5185
+S24_1785,1928 British Royal Navy Airplane,S24_3949,Corsair F4U ( Bird Cage),14,24,25,0.5833,0.5600
+S24_1785,1928 British Royal Navy Airplane,S700_2466,America West Airlines B757-200,14,24,25,0.5833,0.5600
+S24_1785,1928 British Royal Navy Airplane,S700_4002,American Airlines: MD-11S,14,24,25,0.5833,0.5600
+S24_3420,1937 Horch 930V Limousine,S24_3816,1940 Ford Delivery Sedan,14,24,24,0.5833,0.5833
+S24_3816,1940 Ford Delivery Sedan,S700_1138,The Schooner Bluenose,14,24,24,0.5833,0.5833
+S24_3949,Corsair F4U ( Bird Cage),S32_4289,1928 Ford Phaeton Deluxe,14,25,25,0.5600,0.5600
+S24_3949,Corsair F4U ( Bird Cage),S700_2047,HMS Bounty,14,25,24,0.5600,0.5833
+S32_4289,1928 Ford Phaeton Deluxe,S700_4002,American Airlines: MD-11S,14,25,25,0.5600,0.5600
+S50_1392,Diamond T620 Semi-Skirted Tanker,S50_1514,1962 City of Detroit Streetcar,14,27,26,0.5185,0.5385
+S700_1938,The Mayflower,S700_3962,The Queen Mary,14,23,22,0.6087,0.6364
+S700_2466,America West Airlines B757-200,S700_2834,ATA: B757-300,14,25,26,0.5600,0.5385
+S700_4002,American Airlines: MD-11S,S72_1253,Boeing X-32A JSF,14,25,24,0.5600,0.5833
+S10_1949,1952 Alpine Renault 1300,S700_2824,1982 Camaro Z28,13,27,26,0.4815,0.5000
+S10_2016,1996 Moto Guzzi 1100i,S12_2823,2002 Suzuki XREO,13,27,27,0.4815,0.4815
+S10_2016,1996 Moto Guzzi 1100i,S700_2834,ATA: B757-300,13,27,26,0.4815,0.5000
+S10_4757,1972 Alfa Romeo GTA,S700_2610,The USS Constitution Ship,13,25,22,0.5200,0.5909
+S10_4962,1962 LanciaA Delta 16V,S18_4668,1939 Cadillac Limousine,13,25,26,0.5200,0.5000
+S12_1108,2001 Ferrari Enzo,S18_3140,1903 Ford Model A,13,26,24,0.5000,0.5417
+S12_1108,2001 Ferrari Enzo,S18_3259,Collectable Wooden Train,13,26,24,0.5000,0.5417
+S12_2823,2002 Suzuki XREO,S18_2625,1936 Harley Davidson El Knucklehead,13,27,27,0.4815,0.4815
+S12_3148,1969 Corvair Monza,S18_3259,Collectable Wooden Train,13,26,24,0.5000,0.5417
+S12_4473,1957 Chevy Pickup,S32_1268,1980’s GM Manhattan Express,13,27,26,0.4815,0.5000
+S12_4675,1969 Dodge Charger,S18_3278,1969 Dodge Super Bee,13,26,27,0.5000,0.4815
+S12_4675,1969 Dodge Charger,S24_3371,1971 Alpine Renault 1600s,13,26,26,0.5000,0.5000
+S18_1097,1940 Ford Pickup Truck,S18_4600,1940s Ford truck,13,26,25,0.5000,0.5200
+S18_1097,1940 Ford Pickup Truck,S700_2824,1982 Camaro Z28,13,26,26,0.5000,0.5000
+S18_1129,1993 Mazda RX-7,S18_1889,1948 Porsche 356-A Roadster,13,25,26,0.5200,0.5000
+S18_1342,1937 Lincoln Berline,S18_2957,1934 Ford V8 Coupe,13,27,27,0.4815,0.4815
+S18_1342,1937 Lincoln Berline,S18_3136,18th Century Vintage Horse Carriage,13,27,27,0.4815,0.4815
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_2325,1932 Model A Ford J-Coupe,13,27,26,0.4815,0.5000
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_4258,1936 Chrysler Airflow,13,27,27,0.4815,0.4815
+S18_1589,1965 Aston Martin DB5,S18_1984,1995 Honda Civic,13,22,25,0.5909,0.5200
+S18_1589,1965 Aston Martin DB5,S24_1046,1970 Chevy Chevelle SS 454,13,22,22,0.5909,0.5909
+S18_1589,1965 Aston Martin DB5,S24_3432,2002 Chevy Corvette,13,22,23,0.5909,0.5652
+S18_1662,1980s Black Hawk Helicopter,S24_3816,1940 Ford Delivery Sedan,13,24,24,0.5417,0.5417
+S18_1749,1917 Grand Touring Sedan,S18_4933,1957 Ford Thunderbird,13,22,21,0.5909,0.6190
+S18_1749,1917 Grand Touring Sedan,S24_2022,1938 Cadillac V-16 Presidential Limousine,13,22,26,0.5909,0.5000
+S18_2238,1998 Chrysler Plymouth Prowler,S32_3207,1950's Chicago Surface Lines Streetcar,13,27,26,0.4815,0.5000
+S18_2248,1911 Ford Town Car,S18_4933,1957 Ford Thunderbird,13,22,21,0.5909,0.6190
+S18_2319,1964 Mercedes Tour Bus,S32_1268,1980’s GM Manhattan Express,13,26,26,0.5000,0.5000
+S18_2325,1932 Model A Ford J-Coupe,S18_4933,1957 Ford Thunderbird,13,26,21,0.5000,0.6190
+S18_2432,1926 Ford Fire Engine,S24_2840,1958 Chevy Corvette Limited Edition,13,26,27,0.5000,0.4815
+S18_2795,1928 Mercedes-Benz SSK,S18_3320,1917 Maxwell Touring Car,13,26,27,0.5000,0.4815
+S18_2795,1928 Mercedes-Benz SSK,S24_3969,1936 Mercedes Benz 500k Roadster,13,26,24,0.5000,0.5417
+S18_2870,1999 Indy 500 Monte Carlo SS,S18_3232,1992 Ferrari 360 Spider red,13,23,50,0.5652,0.2600
+S18_3140,1903 Ford Model A,S50_1514,1962 City of Detroit Streetcar,13,24,26,0.5417,0.5000
+S18_3140,1903 Ford Model A,S72_3212,Pont Yacht,13,24,22,0.5417,0.5909
+S18_3259,Collectable Wooden Train,S50_1514,1962 City of Detroit Streetcar,13,24,26,0.5417,0.5000
+S18_3259,Collectable Wooden Train,S72_3212,Pont Yacht,13,24,22,0.5417,0.5909
+S18_3278,1969 Dodge Super Bee,S24_3856,1956 Porsche 356A Coupe,13,27,26,0.4815,0.5000
+S18_3278,1969 Dodge Super Bee,S32_2206,1982 Ducati 996 R,13,27,27,0.4815,0.4815
+S18_3482,1976 Ford Gran Torino,S32_2206,1982 Ducati 996 R,13,27,27,0.4815,0.4815
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_1046,1970 Chevy Chevelle SS 454,13,22,22,0.5909,0.5909
+S18_4668,1939 Cadillac Limousine,S24_4258,1936 Chrysler Airflow,13,26,27,0.5000,0.4815
+S24_1628,1966 Shelby Cobra 427 S/C,S24_2766,1949 Jaguar XK 120,13,22,23,0.5909,0.5652
+S24_1628,1966 Shelby Cobra 427 S/C,S24_3191,1969 Chevrolet Camaro Z28,13,22,23,0.5909,0.5652
+S24_2000,1960 BSA Gold Star DBD34,S24_4278,1900s Vintage Tri-Plane,13,28,25,0.4643,0.5200
+S24_2840,1958 Chevy Corvette Limited Edition,S32_1268,1980’s GM Manhattan Express,13,27,26,0.4815,0.5000
+S24_2887,1952 Citroen-15CV,S24_3969,1936 Mercedes Benz 500k Roadster,13,22,24,0.5909,0.5417
+S24_3151,1912 Ford Model T Delivery Wagon,S24_3816,1940 Ford Delivery Sedan,13,24,24,0.5417,0.5417
+S24_3420,1937 Horch 930V Limousine,S700_2466,America West Airlines B757-200,13,24,25,0.5417,0.5200
+S24_3816,1940 Ford Delivery Sedan,S700_2610,The USS Constitution Ship,13,24,22,0.5417,0.5909
+S24_3949,Corsair F4U ( Bird Cage),S24_4278,1900s Vintage Tri-Plane,13,25,25,0.5200,0.5200
+S24_3949,Corsair F4U ( Bird Cage),S72_1253,Boeing X-32A JSF,13,25,24,0.5200,0.5417
+S24_4278,1900s Vintage Tri-Plane,S700_4002,American Airlines: MD-11S,13,25,25,0.5200,0.5200
+S32_1374,1997 BMW F650 ST,S50_1341,1930 Buick Marquette Phaeton,13,26,25,0.5000,0.5200
+S32_1374,1997 BMW F650 ST,S700_1691,American Airlines: B767-300,13,26,25,0.5000,0.5200
+S700_1938,The Mayflower,S700_3505,The Titanic,13,23,22,0.5652,0.5909
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_2360,1982 Ducati 900 Monster,12,27,27,0.4444,0.4444
+S10_1678,1969 Harley Davidson Ultimate Chopper,S32_1374,1997 BMW F650 ST,12,27,26,0.4444,0.4615
+S10_1678,1969 Harley Davidson Ultimate Chopper,S32_4485,1974 Ducati 350 Mk3 Desmo,12,27,27,0.4444,0.4444
+S10_1678,1969 Harley Davidson Ultimate Chopper,S50_4713,2002 Yamaha YZR M1,12,27,27,0.4444,0.4444
+S10_1949,1952 Alpine Renault 1300,S18_3320,1917 Maxwell Touring Car,12,27,27,0.4444,0.4444
+S10_1949,1952 Alpine Renault 1300,S18_4600,1940s Ford truck,12,27,25,0.4444,0.4800
+S10_1949,1952 Alpine Renault 1300,S24_4258,1936 Chrysler Airflow,12,27,27,0.4444,0.4444
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S700_2834,ATA: B757-300,12,27,26,0.4444,0.4615
+S10_4757,1972 Alfa Romeo GTA,S24_2841,1900s Vintage Bi-Plane,12,25,24,0.4800,0.5000
+S10_4757,1972 Alfa Romeo GTA,S24_3151,1912 Ford Model T Delivery Wagon,12,25,24,0.4800,0.5000
+S10_4757,1972 Alfa Romeo GTA,S24_3420,1937 Horch 930V Limousine,12,25,24,0.4800,0.5000
+S12_1099,1968 Ford Mustang,S24_3856,1956 Porsche 356A Coupe,12,26,26,0.4615,0.4615
+S12_1666,1958 Setra Bus,S18_3136,18th Century Vintage Horse Carriage,12,26,27,0.4615,0.4444
+S12_2823,2002 Suzuki XREO,S32_2206,1982 Ducati 996 R,12,27,27,0.4444,0.4444
+S12_3148,1969 Corvair Monza,S18_2238,1998 Chrysler Plymouth Prowler,12,26,27,0.4615,0.4444
+S12_3148,1969 Corvair Monza,S18_3140,1903 Ford Model A,12,26,24,0.4615,0.5000
+S12_3380,1968 Dodge Charger,S24_2972,1982 Lamborghini Diablo,12,26,25,0.4615,0.4800
+S12_3380,1968 Dodge Charger,S24_4620,1961 Chevrolet Impala,12,26,27,0.4615,0.4444
+S12_3891,1969 Ford Falcon,S700_1938,The Mayflower,12,26,23,0.4615,0.5217
+S12_3990,1970 Plymouth Hemi Cuda,S24_3856,1956 Porsche 356A Coupe,12,26,26,0.4615,0.4615
+S12_4473,1957 Chevy Pickup,S18_2432,1926 Ford Fire Engine,12,27,26,0.4444,0.4615
+S18_1129,1993 Mazda RX-7,S18_1589,1965 Aston Martin DB5,12,25,22,0.4800,0.5455
+S18_1342,1937 Lincoln Berline,S24_3969,1936 Mercedes Benz 500k Roadster,12,27,24,0.4444,0.5000
+S18_1342,1937 Lincoln Berline,S24_4258,1936 Chrysler Airflow,12,27,27,0.4444,0.4444
+S18_1889,1948 Porsche 356-A Roadster,S18_1984,1995 Honda Civic,12,26,25,0.4615,0.4800
+S18_1889,1948 Porsche 356-A Roadster,S18_3482,1976 Ford Gran Torino,12,26,27,0.4615,0.4444
+S18_2238,1998 Chrysler Plymouth Prowler,S18_4027,1970 Triumph Spitfire,12,27,26,0.4444,0.4615
+S18_2248,1911 Ford Town Car,S18_2795,1928 Mercedes-Benz SSK,12,22,26,0.5455,0.4615
+S18_2581,P-51-D Mustang,S24_2000,1960 BSA Gold Star DBD34,12,24,28,0.5000,0.4286
+S18_2581,P-51-D Mustang,S24_3949,Corsair F4U ( Bird Cage),12,24,25,0.5000,0.4800
+S18_2581,P-51-D Mustang,S700_2466,America West Airlines B757-200,12,24,25,0.5000,0.4800
+S18_2581,P-51-D Mustang,S700_4002,American Airlines: MD-11S,12,24,25,0.5000,0.4800
+S18_2949,1913 Ford Model T Speedster,S18_4668,1939 Cadillac Limousine,12,27,26,0.4444,0.4615
+S18_3140,1903 Ford Model A,S700_3962,The Queen Mary,12,24,22,0.5000,0.5455
+S18_3232,1992 Ferrari 360 Spider red,S18_3685,1948 Porsche Type 356 Roadster,12,50,22,0.2400,0.5455
+S18_3232,1992 Ferrari 360 Spider red,S32_1268,1980’s GM Manhattan Express,12,50,26,0.2400,0.4615
+S18_3259,Collectable Wooden Train,S700_1138,The Schooner Bluenose,12,24,24,0.5000,0.5000
+S18_3259,Collectable Wooden Train,S700_3962,The Queen Mary,12,24,22,0.5000,0.5455
+S18_3482,1976 Ford Gran Torino,S24_2360,1982 Ducati 900 Monster,12,27,27,0.4444,0.4444
+S18_3482,1976 Ford Gran Torino,S24_2972,1982 Lamborghini Diablo,12,27,25,0.4444,0.4800
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_3949,Corsair F4U ( Bird Cage),12,24,25,0.5000,0.4800
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_2022,1938 Cadillac V-16 Presidential Limousine,12,22,26,0.5455,0.4615
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_3432,2002 Chevy Corvette,12,22,23,0.5455,0.5217
+S18_4668,1939 Cadillac Limousine,S24_2300,1962 Volkswagen Microbus,12,26,26,0.4615,0.4615
+S18_4933,1957 Ford Thunderbird,S24_1937,1939 Chevrolet Deluxe Coupe,12,21,26,0.5714,0.4615
+S18_4933,1957 Ford Thunderbird,S24_3969,1936 Mercedes Benz 500k Roadster,12,21,24,0.5714,0.5000
+S24_1578,1997 BMW R 1100 S,S32_1374,1997 BMW F650 ST,12,27,26,0.4444,0.4615
+S24_2011,18th century schooner,S700_2610,The USS Constitution Ship,12,24,22,0.5000,0.5455
+S24_2766,1949 Jaguar XK 120,S24_3969,1936 Mercedes Benz 500k Roadster,12,23,24,0.5217,0.5000
+S24_2841,1900s Vintage Bi-Plane,S700_2466,America West Airlines B757-200,12,24,25,0.5000,0.4800
+S24_3191,1969 Chevrolet Camaro Z28,S24_3969,1936 Mercedes Benz 500k Roadster,12,23,24,0.5217,0.5000
+S24_3371,1971 Alpine Renault 1600s,S32_2206,1982 Ducati 996 R,12,26,27,0.4615,0.4444
+S24_3856,1956 Porsche 356A Coupe,S24_4620,1961 Chevrolet Impala,12,26,27,0.4615,0.4444
+S24_4048,1992 Porsche Cayenne Turbo Silver,S50_1514,1962 City of Detroit Streetcar,12,26,26,0.4615,0.4615
+S32_1268,1980’s GM Manhattan Express,S32_2509,1954 Greyhound Scenicruiser,12,26,27,0.4615,0.4444
+S32_2509,1954 Greyhound Scenicruiser,S32_3207,1950's Chicago Surface Lines Streetcar,12,27,26,0.4444,0.4615
+S50_1514,1962 City of Detroit Streetcar,S700_1938,The Mayflower,12,26,23,0.4615,0.5217
+S700_2047,HMS Bounty,S700_2466,America West Airlines B757-200,12,24,25,0.5000,0.4800
+S10_1678,1969 Harley Davidson Ultimate Chopper,S700_2834,ATA: B757-300,11,27,26,0.4074,0.4231
+S10_2016,1996 Moto Guzzi 1100i,S18_2581,P-51-D Mustang,11,27,24,0.4074,0.4583
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S18_2581,P-51-D Mustang,11,27,24,0.4074,0.4583
+S10_4757,1972 Alfa Romeo GTA,S18_1662,1980s Black Hawk Helicopter,11,25,24,0.4400,0.4583
+S10_4757,1972 Alfa Romeo GTA,S700_1138,The Schooner Bluenose,11,25,24,0.4400,0.4583
+S10_4757,1972 Alfa Romeo GTA,S700_3505,The Titanic,11,25,22,0.4400,0.5000
+S10_4962,1962 LanciaA Delta 16V,S18_2949,1913 Ford Model T Speedster,11,25,27,0.4400,0.4074
+S12_1108,2001 Ferrari Enzo,S50_1392,Diamond T620 Semi-Skirted Tanker,11,26,27,0.4231,0.4074
+S12_1108,2001 Ferrari Enzo,S700_1938,The Mayflower,11,26,23,0.4231,0.4783
+S12_1666,1958 Setra Bus,S18_2957,1934 Ford V8 Coupe,11,26,27,0.4231,0.4074
+S12_1666,1958 Setra Bus,S32_1268,1980’s GM Manhattan Express,11,26,26,0.4231,0.4231
+S12_2823,2002 Suzuki XREO,S24_2000,1960 BSA Gold Star DBD34,11,27,28,0.4074,0.3929
+S12_3148,1969 Corvair Monza,S24_1444,1970 Dodge Coronet,11,26,27,0.4231,0.4074
+S12_3148,1969 Corvair Monza,S700_1938,The Mayflower,11,26,23,0.4231,0.4783
+S12_3380,1968 Dodge Charger,S18_4721,1957 Corvette Convertible,11,26,27,0.4231,0.4074
+S12_4675,1969 Dodge Charger,S18_1129,1993 Mazda RX-7,11,26,25,0.4231,0.4400
+S12_4675,1969 Dodge Charger,S18_3482,1976 Ford Gran Torino,11,26,27,0.4231,0.4074
+S18_1097,1940 Ford Pickup Truck,S18_2432,1926 Ford Fire Engine,11,26,26,0.4231,0.4231
+S18_1342,1937 Lincoln Berline,S18_2949,1913 Ford Model T Speedster,11,27,27,0.4074,0.4074
+S18_1589,1965 Aston Martin DB5,S24_2766,1949 Jaguar XK 120,11,22,23,0.5000,0.4783
+S18_1589,1965 Aston Martin DB5,S24_3191,1969 Chevrolet Camaro Z28,11,22,23,0.5000,0.4783
+S18_1749,1917 Grand Touring Sedan,S18_2795,1928 Mercedes-Benz SSK,11,22,26,0.5000,0.4231
+S18_1749,1917 Grand Touring Sedan,S24_2887,1952 Citroen-15CV,11,22,22,0.5000,0.5000
+S18_1984,1995 Honda Civic,S24_1628,1966 Shelby Cobra 427 S/C,11,25,22,0.4400,0.5000
+S18_2248,1911 Ford Town Car,S24_2887,1952 Citroen-15CV,11,22,22,0.5000,0.5000
+S18_2325,1932 Model A Ford J-Coupe,S24_2887,1952 Citroen-15CV,11,26,22,0.4231,0.5000
+S18_2432,1926 Ford Fire Engine,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,11,26,26,0.4231,0.4231
+S18_2432,1926 Ford Fire Engine,S700_2824,1982 Camaro Z28,11,26,26,0.4231,0.4231
+S18_2581,P-51-D Mustang,S18_2625,1936 Harley Davidson El Knucklehead,11,24,27,0.4583,0.4074
+S18_2625,1936 Harley Davidson El Knucklehead,S700_2834,ATA: B757-300,11,27,26,0.4074,0.4231
+S18_2795,1928 Mercedes-Benz SSK,S18_2957,1934 Ford V8 Coupe,11,26,27,0.4231,0.4074
+S18_2795,1928 Mercedes-Benz SSK,S18_3136,18th Century Vintage Horse Carriage,11,26,27,0.4231,0.4074
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_1046,1970 Chevy Chevelle SS 454,11,23,22,0.4783,0.5000
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_2972,1982 Lamborghini Diablo,11,23,25,0.4783,0.4400
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_3432,2002 Chevy Corvette,11,23,23,0.4783,0.4783
+S18_3140,1903 Ford Model A,S700_1138,The Schooner Bluenose,11,24,24,0.4583,0.4583
+S18_3140,1903 Ford Model A,S700_3505,The Titanic,11,24,22,0.4583,0.5000
+S18_3259,Collectable Wooden Train,S24_3151,1912 Ford Model T Delivery Wagon,11,24,24,0.4583,0.4583
+S18_3259,Collectable Wooden Train,S700_3505,The Titanic,11,24,22,0.4583,0.5000
+S18_3278,1969 Dodge Super Bee,S24_2360,1982 Ducati 900 Monster,11,27,27,0.4074,0.4074
+S18_3278,1969 Dodge Super Bee,S24_2972,1982 Lamborghini Diablo,11,27,25,0.4074,0.4400
+S18_3320,1917 Maxwell Touring Car,S24_2022,1938 Cadillac V-16 Presidential Limousine,11,27,26,0.4074,0.4231
+S18_3685,1948 Porsche Type 356 Roadster,S24_2972,1982 Lamborghini Diablo,11,22,25,0.5000,0.4400
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_4002,American Airlines: MD-11S,11,24,25,0.4583,0.4400
+S18_4027,1970 Triumph Spitfire,S24_2840,1958 Chevy Corvette Limited Edition,11,26,27,0.4231,0.4074
+S18_4027,1970 Triumph Spitfire,S50_1392,Diamond T620 Semi-Skirted Tanker,11,26,27,0.4231,0.4074
+S18_4522,1904 Buick Runabout,S700_2610,The USS Constitution Ship,11,25,22,0.4400,0.5000
+S18_4721,1957 Corvette Convertible,S24_3856,1956 Porsche 356A Coupe,11,27,26,0.4074,0.4231
+S24_1444,1970 Dodge Coronet,S24_2300,1962 Volkswagen Microbus,11,27,26,0.4074,0.4231
+S24_2000,1960 BSA Gold Star DBD34,S32_4289,1928 Ford Phaeton Deluxe,11,28,25,0.3929,0.4400
+S24_2840,1958 Chevy Corvette Limited Edition,S32_3207,1950's Chicago Surface Lines Streetcar,11,27,26,0.4074,0.4231
+S24_3432,2002 Chevy Corvette,S24_3969,1936 Mercedes Benz 500k Roadster,11,23,24,0.4783,0.4583
+S24_3949,Corsair F4U ( Bird Cage),S700_2834,ATA: B757-300,11,25,26,0.4400,0.4231
+S24_4258,1936 Chrysler Airflow,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,11,27,26,0.4074,0.4231
+S32_1374,1997 BMW F650 ST,S700_3167,F/A 18 Hornet 1/72,11,26,24,0.4231,0.4583
+S700_2466,America West Airlines B757-200,S72_1253,Boeing X-32A JSF,11,25,24,0.4400,0.4583
+S700_2834,ATA: B757-300,S700_4002,American Airlines: MD-11S,11,26,25,0.4231,0.4400
+S10_1949,1952 Alpine Renault 1300,S18_1367,1936 Mercedes-Benz 500K Special Roadster,10,27,27,0.3704,0.3704
+S10_1949,1952 Alpine Renault 1300,S18_2432,1926 Ford Fire Engine,10,27,26,0.3704,0.3846
+S10_4757,1972 Alfa Romeo GTA,S700_3962,The Queen Mary,10,25,22,0.4000,0.4545
+S10_4757,1972 Alfa Romeo GTA,S72_3212,Pont Yacht,10,25,22,0.4000,0.4545
+S10_4962,1962 LanciaA Delta 16V,S18_3136,18th Century Vintage Horse Carriage,10,25,27,0.4000,0.3704
+S12_1099,1968 Ford Mustang,S18_3782,1957 Vespa GS150,10,26,27,0.3846,0.3704
+S12_1099,1968 Ford Mustang,S24_2972,1982 Lamborghini Diablo,10,26,25,0.3846,0.4000
+S12_1108,2001 Ferrari Enzo,S24_4048,1992 Porsche Cayenne Turbo Silver,10,26,26,0.3846,0.3846
+S12_2823,2002 Suzuki XREO,S18_3782,1957 Vespa GS150,10,27,27,0.3704,0.3704
+S12_3380,1968 Dodge Charger,S18_3232,1992 Ferrari 360 Spider red,10,26,50,0.3846,0.2000
+S12_3891,1969 Ford Falcon,S18_4522,1904 Buick Runabout,10,26,25,0.3846,0.4000
+S12_3891,1969 Ford Falcon,S24_2011,18th century schooner,10,26,24,0.3846,0.4167
+S12_3891,1969 Ford Falcon,S24_4048,1992 Porsche Cayenne Turbo Silver,10,26,26,0.3846,0.3846
+S12_3990,1970 Plymouth Hemi Cuda,S18_3782,1957 Vespa GS150,10,26,27,0.3846,0.3704
+S12_3990,1970 Plymouth Hemi Cuda,S24_2972,1982 Lamborghini Diablo,10,26,25,0.3846,0.4000
+S12_4473,1957 Chevy Pickup,S32_3207,1950's Chicago Surface Lines Streetcar,10,27,26,0.3704,0.3846
+S12_4675,1969 Dodge Charger,S18_1984,1995 Honda Civic,10,26,25,0.3846,0.4000
+S18_1097,1940 Ford Pickup Truck,S18_3320,1917 Maxwell Touring Car,10,26,27,0.3846,0.3704
+S18_1097,1940 Ford Pickup Truck,S24_4258,1936 Chrysler Airflow,10,26,27,0.3846,0.3704
+S18_1129,1993 Mazda RX-7,S24_1628,1966 Shelby Cobra 427 S/C,10,25,22,0.4000,0.4545
+S18_1129,1993 Mazda RX-7,S24_3371,1971 Alpine Renault 1600s,10,25,26,0.4000,0.3846
+S18_1342,1937 Lincoln Berline,S18_2248,1911 Ford Town Car,10,27,22,0.3704,0.4545
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_2248,1911 Ford Town Car,10,27,22,0.3704,0.4545
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_3969,1936 Mercedes Benz 500k Roadster,10,27,24,0.3704,0.4167
+S18_1589,1965 Aston Martin DB5,S18_3232,1992 Ferrari 360 Spider red,10,22,50,0.4545,0.2000
+S18_1589,1965 Aston Martin DB5,S24_2972,1982 Lamborghini Diablo,10,22,25,0.4545,0.4000
+S18_1589,1965 Aston Martin DB5,S24_3856,1956 Porsche 356A Coupe,10,22,26,0.4545,0.3846
+S18_1662,1980s Black Hawk Helicopter,S700_3167,F/A 18 Hornet 1/72,10,24,24,0.4167,0.4167
+S18_1749,1917 Grand Touring Sedan,S24_2766,1949 Jaguar XK 120,10,22,23,0.4545,0.4348
+S18_1749,1917 Grand Touring Sedan,S24_3191,1969 Chevrolet Camaro Z28,10,22,23,0.4545,0.4348
+S18_2238,1998 Chrysler Plymouth Prowler,S32_1268,1980’s GM Manhattan Express,10,27,26,0.3704,0.3846
+S18_2248,1911 Ford Town Car,S24_1046,1970 Chevy Chevelle SS 454,10,22,22,0.4545,0.4545
+S18_2248,1911 Ford Town Car,S24_2766,1949 Jaguar XK 120,10,22,23,0.4545,0.4348
+S18_2248,1911 Ford Town Car,S24_3191,1969 Chevrolet Camaro Z28,10,22,23,0.4545,0.4348
+S18_2319,1964 Mercedes Tour Bus,S18_4600,1940s Ford truck,10,26,25,0.3846,0.4000
+S18_2325,1932 Model A Ford J-Coupe,S24_1046,1970 Chevy Chevelle SS 454,10,26,22,0.3846,0.4545
+S18_2325,1932 Model A Ford J-Coupe,S24_2766,1949 Jaguar XK 120,10,26,23,0.3846,0.4348
+S18_2325,1932 Model A Ford J-Coupe,S24_3191,1969 Chevrolet Camaro Z28,10,26,23,0.3846,0.4348
+S18_2795,1928 Mercedes-Benz SSK,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,10,26,22,0.3846,0.4545
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_3856,1956 Porsche 356A Coupe,10,23,26,0.4348,0.3846
+S18_3029,1999 Yamaha Speed Boat,S24_3949,Corsair F4U ( Bird Cage),10,22,25,0.4545,0.4000
+S18_3029,1999 Yamaha Speed Boat,S700_2610,The USS Constitution Ship,10,22,22,0.4545,0.4545
+S18_3029,1999 Yamaha Speed Boat,S700_4002,American Airlines: MD-11S,10,22,25,0.4545,0.4000
+S18_3136,18th Century Vintage Horse Carriage,S18_4668,1939 Cadillac Limousine,10,27,26,0.3704,0.3846
+S18_3140,1903 Ford Model A,S24_3151,1912 Ford Model T Delivery Wagon,10,24,24,0.4167,0.4167
+S18_3232,1992 Ferrari 360 Spider red,S18_4027,1970 Triumph Spitfire,10,50,26,0.2000,0.3846
+S18_3232,1992 Ferrari 360 Spider red,S24_3371,1971 Alpine Renault 1600s,10,50,26,0.2000,0.3846
+S18_3259,Collectable Wooden Train,S18_4027,1970 Triumph Spitfire,10,24,26,0.4167,0.3846
+S18_3278,1969 Dodge Super Bee,S32_4485,1974 Ducati 350 Mk3 Desmo,10,27,27,0.3704,0.3704
+S18_3278,1969 Dodge Super Bee,S50_4713,2002 Yamaha YZR M1,10,27,27,0.3704,0.3704
+S18_3482,1976 Ford Gran Torino,S32_4485,1974 Ducati 350 Mk3 Desmo,10,27,27,0.3704,0.3704
+S18_3685,1948 Porsche Type 356 Roadster,S24_1046,1970 Chevy Chevelle SS 454,10,22,22,0.4545,0.4545
+S18_3685,1948 Porsche Type 356 Roadster,S24_3432,2002 Chevy Corvette,10,22,23,0.4545,0.4348
+S18_3685,1948 Porsche Type 356 Roadster,S24_3856,1956 Porsche 356A Coupe,10,22,26,0.4545,0.3846
+S18_4522,1904 Buick Runabout,S50_1514,1962 City of Detroit Streetcar,10,25,26,0.4000,0.3846
+S24_1444,1970 Dodge Coronet,S50_1514,1962 City of Detroit Streetcar,10,27,26,0.3704,0.3846
+S24_1628,1966 Shelby Cobra 427 S/C,S24_2887,1952 Citroen-15CV,10,22,22,0.4545,0.4545
+S24_1785,1928 British Royal Navy Airplane,S24_2000,1960 BSA Gold Star DBD34,10,24,28,0.4167,0.3571
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_2887,1952 Citroen-15CV,10,26,22,0.3846,0.4545
+S24_2000,1960 BSA Gold Star DBD34,S50_1341,1930 Buick Marquette Phaeton,10,28,25,0.3571,0.4000
+S24_2000,1960 BSA Gold Star DBD34,S700_1691,American Airlines: B767-300,10,28,25,0.3571,0.4000
+S24_2300,1962 Volkswagen Microbus,S50_1392,Diamond T620 Semi-Skirted Tanker,10,26,27,0.3846,0.3704
+S24_2972,1982 Lamborghini Diablo,S24_4620,1961 Chevrolet Impala,10,25,27,0.4000,0.3704
+S24_3151,1912 Ford Model T Delivery Wagon,S700_1938,The Mayflower,10,24,23,0.4167,0.4348
+S24_4258,1936 Chrysler Airflow,S700_2824,1982 Camaro Z28,10,27,26,0.3704,0.3846
+S32_1374,1997 BMW F650 ST,S700_2466,America West Airlines B757-200,10,26,25,0.3846,0.4000
+S700_1138,The Schooner Bluenose,S700_1938,The Mayflower,10,24,23,0.4167,0.4348
+S10_2016,1996 Moto Guzzi 1100i,S24_1785,1928 British Royal Navy Airplane,9,27,24,0.3333,0.3750
+S10_2016,1996 Moto Guzzi 1100i,S24_4278,1900s Vintage Tri-Plane,9,27,25,0.3333,0.3600
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_1785,1928 British Royal Navy Airplane,9,27,24,0.3333,0.3750
+S10_4757,1972 Alfa Romeo GTA,S24_2011,18th century schooner,9,25,24,0.3600,0.3750
+S10_4962,1962 LanciaA Delta 16V,S18_2319,1964 Mercedes Tour Bus,9,25,26,0.3600,0.3462
+S10_4962,1962 LanciaA Delta 16V,S18_2957,1934 Ford V8 Coupe,9,25,27,0.3600,0.3333
+S10_4962,1962 LanciaA Delta 16V,S18_3232,1992 Ferrari 360 Spider red,9,25,50,0.3600,0.1800
+S12_1099,1968 Ford Mustang,S24_2360,1982 Ducati 900 Monster,9,26,27,0.3462,0.3333
+S12_3148,1969 Corvair Monza,S12_4473,1957 Chevy Pickup,9,26,27,0.3462,0.3333
+S12_3148,1969 Corvair Monza,S24_4048,1992 Porsche Cayenne Turbo Silver,9,26,26,0.3462,0.3462
+S12_3148,1969 Corvair Monza,S50_1392,Diamond T620 Semi-Skirted Tanker,9,26,27,0.3462,0.3333
+S12_3891,1969 Ford Falcon,S50_1392,Diamond T620 Semi-Skirted Tanker,9,26,27,0.3462,0.3333
+S12_3990,1970 Plymouth Hemi Cuda,S18_3232,1992 Ferrari 360 Spider red,9,26,50,0.3462,0.1800
+S12_4473,1957 Chevy Pickup,S18_4027,1970 Triumph Spitfire,9,27,26,0.3333,0.3462
+S12_4473,1957 Chevy Pickup,S700_2824,1982 Camaro Z28,9,27,26,0.3333,0.3462
+S18_1097,1940 Ford Pickup Truck,S18_1367,1936 Mercedes-Benz 500K Special Roadster,9,26,27,0.3462,0.3333
+S18_1342,1937 Lincoln Berline,S18_1749,1917 Grand Touring Sedan,9,27,22,0.3333,0.4091
+S18_1342,1937 Lincoln Berline,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,9,27,22,0.3333,0.4091
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_1749,1917 Grand Touring Sedan,9,27,22,0.3333,0.4091
+S18_1662,1980s Black Hawk Helicopter,S50_1341,1930 Buick Marquette Phaeton,9,24,25,0.3750,0.3600
+S18_1662,1980s Black Hawk Helicopter,S700_1691,American Airlines: B767-300,9,24,25,0.3750,0.3600
+S18_1749,1917 Grand Touring Sedan,S24_1046,1970 Chevy Chevelle SS 454,9,22,22,0.4091,0.4091
+S18_1984,1995 Honda Civic,S24_3371,1971 Alpine Renault 1600s,9,25,26,0.3600,0.3462
+S18_2238,1998 Chrysler Plymouth Prowler,S18_2432,1926 Ford Fire Engine,9,27,26,0.3333,0.3462
+S18_2248,1911 Ford Town Car,S24_3432,2002 Chevy Corvette,9,22,23,0.4091,0.3913
+S18_2319,1964 Mercedes Tour Bus,S18_4027,1970 Triumph Spitfire,9,26,26,0.3462,0.3462
+S18_2325,1932 Model A Ford J-Coupe,S18_3320,1917 Maxwell Touring Car,9,26,27,0.3462,0.3333
+S18_2325,1932 Model A Ford J-Coupe,S24_3432,2002 Chevy Corvette,9,26,23,0.3462,0.3913
+S18_2432,1926 Ford Fire Engine,S50_1392,Diamond T620 Semi-Skirted Tanker,9,26,27,0.3462,0.3333
+S18_2581,P-51-D Mustang,S24_1578,1997 BMW R 1100 S,9,24,27,0.3750,0.3333
+S18_2625,1936 Harley Davidson El Knucklehead,S24_1785,1928 British Royal Navy Airplane,9,27,24,0.3333,0.3750
+S18_2795,1928 Mercedes-Benz SSK,S18_2949,1913 Ford Model T Speedster,9,26,27,0.3462,0.3333
+S18_2795,1928 Mercedes-Benz SSK,S24_4258,1936 Chrysler Airflow,9,26,27,0.3462,0.3333
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_2766,1949 Jaguar XK 120,9,23,23,0.3913,0.3913
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_3191,1969 Chevrolet Camaro Z28,9,23,23,0.3913,0.3913
+S18_2949,1913 Ford Model T Speedster,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,9,27,26,0.3333,0.3462
+S18_2957,1934 Ford V8 Coupe,S18_4668,1939 Cadillac Limousine,9,27,26,0.3333,0.3462
+S18_2957,1934 Ford V8 Coupe,S24_2022,1938 Cadillac V-16 Presidential Limousine,9,27,26,0.3333,0.3462
+S18_3136,18th Century Vintage Horse Carriage,S24_2022,1938 Cadillac V-16 Presidential Limousine,9,27,26,0.3333,0.3462
+S18_3140,1903 Ford Model A,S18_4027,1970 Triumph Spitfire,9,24,26,0.3750,0.3462
+S18_3232,1992 Ferrari 360 Spider red,S18_4600,1940s Ford truck,9,50,25,0.1800,0.3600
+S18_3232,1992 Ferrari 360 Spider red,S32_3207,1950's Chicago Surface Lines Streetcar,9,50,26,0.1800,0.3462
+S18_3320,1917 Maxwell Touring Car,S24_1937,1939 Chevrolet Deluxe Coupe,9,27,26,0.3333,0.3462
+S18_3482,1976 Ford Gran Torino,S50_4713,2002 Yamaha YZR M1,9,27,27,0.3333,0.3333
+S18_3782,1957 Vespa GS150,S24_3856,1956 Porsche 356A Coupe,9,27,26,0.3333,0.3462
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_2466,America West Airlines B757-200,9,24,25,0.3750,0.3600
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_2610,The USS Constitution Ship,9,24,22,0.3750,0.4091
+S18_4027,1970 Triumph Spitfire,S700_1938,The Mayflower,9,26,23,0.3462,0.3913
+S18_4721,1957 Corvette Convertible,S24_2972,1982 Lamborghini Diablo,9,27,25,0.3333,0.3600
+S18_4933,1957 Ford Thunderbird,S24_1628,1966 Shelby Cobra 427 S/C,9,21,22,0.4286,0.4091
+S18_4933,1957 Ford Thunderbird,S24_2022,1938 Cadillac V-16 Presidential Limousine,9,21,26,0.4286,0.3462
+S24_1046,1970 Chevy Chevelle SS 454,S24_1937,1939 Chevrolet Deluxe Coupe,9,22,26,0.4091,0.3462
+S24_1046,1970 Chevy Chevelle SS 454,S24_3969,1936 Mercedes Benz 500k Roadster,9,22,24,0.4091,0.3750
+S24_1578,1997 BMW R 1100 S,S24_2360,1982 Ducati 900 Monster,9,27,27,0.3333,0.3333
+S24_1578,1997 BMW R 1100 S,S32_4485,1974 Ducati 350 Mk3 Desmo,9,27,27,0.3333,0.3333
+S24_1578,1997 BMW R 1100 S,S50_4713,2002 Yamaha YZR M1,9,27,27,0.3333,0.3333
+S24_1578,1997 BMW R 1100 S,S700_2834,ATA: B757-300,9,27,26,0.3333,0.3462
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_2766,1949 Jaguar XK 120,9,26,23,0.3462,0.3913
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_3191,1969 Chevrolet Camaro Z28,9,26,23,0.3462,0.3913
+S24_2000,1960 BSA Gold Star DBD34,S700_2466,America West Airlines B757-200,9,28,25,0.3214,0.3600
+S24_2000,1960 BSA Gold Star DBD34,S700_3167,F/A 18 Hornet 1/72,9,28,24,0.3214,0.3750
+S24_2011,18th century schooner,S24_3816,1940 Ford Delivery Sedan,9,24,24,0.3750,0.3750
+S24_2011,18th century schooner,S50_1514,1962 City of Detroit Streetcar,9,24,26,0.3750,0.3462
+S24_2360,1982 Ducati 900 Monster,S24_3371,1971 Alpine Renault 1600s,9,27,26,0.3333,0.3462
+S24_3371,1971 Alpine Renault 1600s,S32_4485,1974 Ducati 350 Mk3 Desmo,9,26,27,0.3462,0.3333
+S24_3420,1937 Horch 930V Limousine,S700_3167,F/A 18 Hornet 1/72,9,24,24,0.3750,0.3750
+S24_3816,1940 Ford Delivery Sedan,S24_3949,Corsair F4U ( Bird Cage),9,24,25,0.3750,0.3600
+S24_3816,1940 Ford Delivery Sedan,S700_3505,The Titanic,9,24,22,0.3750,0.4091
+S24_3816,1940 Ford Delivery Sedan,S700_3962,The Queen Mary,9,24,22,0.3750,0.4091
+S24_3816,1940 Ford Delivery Sedan,S700_4002,American Airlines: MD-11S,9,24,25,0.3750,0.3600
+S24_3816,1940 Ford Delivery Sedan,S72_3212,Pont Yacht,9,24,22,0.3750,0.4091
+S700_1938,The Mayflower,S700_2610,The USS Constitution Ship,9,23,22,0.3913,0.4091
+S10_1678,1969 Harley Davidson Ultimate Chopper,S32_2206,1982 Ducati 996 R,8,27,27,0.2963,0.2963
+S10_1949,1952 Alpine Renault 1300,S32_1268,1980’s GM Manhattan Express,8,27,26,0.2963,0.3077
+S10_2016,1996 Moto Guzzi 1100i,S32_4289,1928 Ford Phaeton Deluxe,8,27,25,0.2963,0.3200
+S10_2016,1996 Moto Guzzi 1100i,S50_1341,1930 Buick Marquette Phaeton,8,27,25,0.2963,0.3200
+S10_2016,1996 Moto Guzzi 1100i,S700_1691,American Airlines: B767-300,8,27,25,0.2963,0.3200
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_4278,1900s Vintage Tri-Plane,8,27,25,0.2963,0.3200
+S10_4962,1962 LanciaA Delta 16V,S32_2509,1954 Greyhound Scenicruiser,8,25,27,0.3200,0.2963
+S12_1099,1968 Ford Mustang,S12_2823,2002 Suzuki XREO,8,26,27,0.3077,0.2963
+S12_1099,1968 Ford Mustang,S18_3232,1992 Ferrari 360 Spider red,8,26,50,0.3077,0.1600
+S12_1099,1968 Ford Mustang,S32_2206,1982 Ducati 996 R,8,26,27,0.3077,0.2963
+S12_1099,1968 Ford Mustang,S32_4485,1974 Ducati 350 Mk3 Desmo,8,26,27,0.3077,0.2963
+S12_1099,1968 Ford Mustang,S50_4713,2002 Yamaha YZR M1,8,26,27,0.3077,0.2963
+S12_1108,2001 Ferrari Enzo,S18_2238,1998 Chrysler Plymouth Prowler,8,26,27,0.3077,0.2963
+S12_1108,2001 Ferrari Enzo,S18_4522,1904 Buick Runabout,8,26,25,0.3077,0.3200
+S12_1108,2001 Ferrari Enzo,S24_1444,1970 Dodge Coronet,8,26,27,0.3077,0.2963
+S12_1108,2001 Ferrari Enzo,S24_2011,18th century schooner,8,26,24,0.3077,0.3333
+S12_1108,2001 Ferrari Enzo,S72_3212,Pont Yacht,8,26,22,0.3077,0.3636
+S12_1666,1958 Setra Bus,S24_2300,1962 Volkswagen Microbus,8,26,26,0.3077,0.3077
+S12_3148,1969 Corvair Monza,S18_4522,1904 Buick Runabout,8,26,25,0.3077,0.3200
+S12_3148,1969 Corvair Monza,S24_2011,18th century schooner,8,26,24,0.3077,0.3333
+S12_3380,1968 Dodge Charger,S18_1129,1993 Mazda RX-7,8,26,25,0.3077,0.3200
+S12_3891,1969 Ford Falcon,S18_2238,1998 Chrysler Plymouth Prowler,8,26,27,0.3077,0.2963
+S12_3891,1969 Ford Falcon,S24_1444,1970 Dodge Coronet,8,26,27,0.3077,0.2963
+S12_3891,1969 Ford Falcon,S72_3212,Pont Yacht,8,26,22,0.3077,0.3636
+S12_3990,1970 Plymouth Hemi Cuda,S18_1129,1993 Mazda RX-7,8,26,25,0.3077,0.3200
+S12_3990,1970 Plymouth Hemi Cuda,S24_2360,1982 Ducati 900 Monster,8,26,27,0.3077,0.2963
+S12_3990,1970 Plymouth Hemi Cuda,S32_2206,1982 Ducati 996 R,8,26,27,0.3077,0.2963
+S12_4473,1957 Chevy Pickup,S18_4600,1940s Ford truck,8,27,25,0.2963,0.3200
+S12_4675,1969 Dodge Charger,S24_4620,1961 Chevrolet Impala,8,26,27,0.3077,0.2963
+S18_1097,1940 Ford Pickup Truck,S32_1268,1980’s GM Manhattan Express,8,26,26,0.3077,0.3077
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,8,27,22,0.2963,0.3636
+S18_1589,1965 Aston Martin DB5,S24_2887,1952 Citroen-15CV,8,22,22,0.3636,0.3636
+S18_1662,1980s Black Hawk Helicopter,S24_1785,1928 British Royal Navy Airplane,8,24,24,0.3333,0.3333
+S18_1749,1917 Grand Touring Sedan,S18_3320,1917 Maxwell Touring Car,8,22,27,0.3636,0.2963
+S18_1749,1917 Grand Touring Sedan,S24_3432,2002 Chevy Corvette,8,22,23,0.3636,0.3478
+S18_1889,1948 Porsche 356-A Roadster,S18_2870,1999 Indy 500 Monte Carlo SS,8,26,23,0.3077,0.3478
+S18_1889,1948 Porsche 356-A Roadster,S18_3685,1948 Porsche Type 356 Roadster,8,26,22,0.3077,0.3636
+S18_1889,1948 Porsche 356-A Roadster,S18_4721,1957 Corvette Convertible,8,26,27,0.3077,0.2963
+S18_1889,1948 Porsche 356-A Roadster,S24_4620,1961 Chevrolet Impala,8,26,27,0.3077,0.2963
+S18_1984,1995 Honda Civic,S24_1046,1970 Chevy Chevelle SS 454,8,25,22,0.3200,0.3636
+S18_1984,1995 Honda Civic,S24_3432,2002 Chevy Corvette,8,25,23,0.3200,0.3478
+S18_2238,1998 Chrysler Plymouth Prowler,S50_1514,1962 City of Detroit Streetcar,8,27,26,0.2963,0.3077
+S18_2248,1911 Ford Town Car,S18_3320,1917 Maxwell Touring Car,8,22,27,0.3636,0.2963
+S18_2319,1964 Mercedes Tour Bus,S32_3207,1950's Chicago Surface Lines Streetcar,8,26,26,0.3077,0.3077
+S18_2319,1964 Mercedes Tour Bus,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,8,26,26,0.3077,0.3077
+S18_2319,1964 Mercedes Tour Bus,S700_2824,1982 Camaro Z28,8,26,26,0.3077,0.3077
+S18_2432,1926 Ford Fire Engine,S18_2949,1913 Ford Model T Speedster,8,26,27,0.3077,0.2963
+S18_2432,1926 Ford Fire Engine,S18_4668,1939 Cadillac Limousine,8,26,26,0.3077,0.3077
+S18_2432,1926 Ford Fire Engine,S24_1444,1970 Dodge Coronet,8,26,27,0.3077,0.2963
+S18_2625,1936 Harley Davidson El Knucklehead,S24_4278,1900s Vintage Tri-Plane,8,27,25,0.2963,0.3200
+S18_2949,1913 Ford Model T Speedster,S18_4600,1940s Ford truck,8,27,25,0.2963,0.3200
+S18_2949,1913 Ford Model T Speedster,S24_2022,1938 Cadillac V-16 Presidential Limousine,8,27,26,0.2963,0.3077
+S18_2949,1913 Ford Model T Speedster,S700_2824,1982 Camaro Z28,8,27,26,0.2963,0.3077
+S18_3029,1999 Yamaha Speed Boat,S24_3151,1912 Ford Model T Delivery Wagon,8,22,24,0.3636,0.3333
+S18_3029,1999 Yamaha Speed Boat,S700_1138,The Schooner Bluenose,8,22,24,0.3636,0.3333
+S18_3029,1999 Yamaha Speed Boat,S700_2466,America West Airlines B757-200,8,22,25,0.3636,0.3200
+S18_3136,18th Century Vintage Horse Carriage,S18_4600,1940s Ford truck,8,27,25,0.2963,0.3200
+S18_3136,18th Century Vintage Horse Carriage,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,8,27,26,0.2963,0.3077
+S18_3136,18th Century Vintage Horse Carriage,S700_2824,1982 Camaro Z28,8,27,26,0.2963,0.3077
+S18_3140,1903 Ford Model A,S32_3207,1950's Chicago Surface Lines Streetcar,8,24,26,0.3333,0.3077
+S18_3140,1903 Ford Model A,S700_2610,The USS Constitution Ship,8,24,22,0.3333,0.3636
+S18_3232,1992 Ferrari 360 Spider red,S24_1628,1966 Shelby Cobra 427 S/C,8,50,22,0.1600,0.3636
+S18_3259,Collectable Wooden Train,S32_3207,1950's Chicago Surface Lines Streetcar,8,24,26,0.3333,0.3077
+S18_3259,Collectable Wooden Train,S700_2610,The USS Constitution Ship,8,24,22,0.3333,0.3636
+S18_3320,1917 Maxwell Touring Car,S18_4668,1939 Cadillac Limousine,8,27,26,0.2963,0.3077
+S18_3320,1917 Maxwell Touring Car,S24_3969,1936 Mercedes Benz 500k Roadster,8,27,24,0.2963,0.3333
+S18_3685,1948 Porsche Type 356 Roadster,S24_2766,1949 Jaguar XK 120,8,22,23,0.3636,0.3478
+S18_3685,1948 Porsche Type 356 Roadster,S24_3191,1969 Chevrolet Camaro Z28,8,22,23,0.3636,0.3478
+S18_4027,1970 Triumph Spitfire,S32_2509,1954 Greyhound Scenicruiser,8,26,27,0.3077,0.2963
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_1628,1966 Shelby Cobra 427 S/C,8,22,22,0.3636,0.3636
+S18_4522,1904 Buick Runabout,S24_3816,1940 Ford Delivery Sedan,8,25,24,0.3200,0.3333
+S18_4600,1940s Ford truck,S32_2509,1954 Greyhound Scenicruiser,8,25,27,0.3200,0.2963
+S24_1578,1997 BMW R 1100 S,S32_2206,1982 Ducati 996 R,8,27,27,0.2963,0.2963
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_3432,2002 Chevy Corvette,8,26,23,0.3077,0.3478
+S24_2022,1938 Cadillac V-16 Presidential Limousine,S24_2887,1952 Citroen-15CV,8,26,22,0.3077,0.3636
+S24_2022,1938 Cadillac V-16 Presidential Limousine,S24_4258,1936 Chrysler Airflow,8,26,27,0.3077,0.2963
+S24_2300,1962 Volkswagen Microbus,S24_4048,1992 Porsche Cayenne Turbo Silver,8,26,26,0.3077,0.3077
+S24_2841,1900s Vintage Bi-Plane,S700_3167,F/A 18 Hornet 1/72,8,24,24,0.3333,0.3333
+S24_3371,1971 Alpine Renault 1600s,S50_4713,2002 Yamaha YZR M1,8,26,27,0.3077,0.2963
+S24_3420,1937 Horch 930V Limousine,S50_1341,1930 Buick Marquette Phaeton,8,24,25,0.3333,0.3200
+S24_3420,1937 Horch 930V Limousine,S700_1691,American Airlines: B767-300,8,24,25,0.3333,0.3200
+S24_3856,1956 Porsche 356A Coupe,S32_2206,1982 Ducati 996 R,8,26,27,0.3077,0.2963
+S50_1514,1962 City of Detroit Streetcar,S700_3962,The Queen Mary,8,26,22,0.3077,0.3636
+S50_1514,1962 City of Detroit Streetcar,S72_3212,Pont Yacht,8,26,22,0.3077,0.3636
+S700_2047,HMS Bounty,S700_2610,The USS Constitution Ship,8,24,22,0.3333,0.3636
+S700_2047,HMS Bounty,S700_3167,F/A 18 Hornet 1/72,8,24,24,0.3333,0.3333
+S700_2610,The USS Constitution Ship,S72_1253,Boeing X-32A JSF,8,22,24,0.3636,0.3333
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_4278,1900s Vintage Tri-Plane,7,27,25,0.2593,0.2800
+S10_1949,1952 Alpine Renault 1300,S18_1342,1937 Lincoln Berline,7,27,27,0.2593,0.2593
+S10_2016,1996 Moto Guzzi 1100i,S700_3167,F/A 18 Hornet 1/72,7,27,24,0.2593,0.2917
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_2360,1982 Ducati 900 Monster,7,27,27,0.2593,0.2593
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S32_2206,1982 Ducati 996 R,7,27,27,0.2593,0.2593
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S32_4289,1928 Ford Phaeton Deluxe,7,27,25,0.2593,0.2800
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S32_4485,1974 Ducati 350 Mk3 Desmo,7,27,27,0.2593,0.2593
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S50_1341,1930 Buick Marquette Phaeton,7,27,25,0.2593,0.2800
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S50_4713,2002 Yamaha YZR M1,7,27,27,0.2593,0.2593
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S700_1691,American Airlines: B767-300,7,27,25,0.2593,0.2800
+S10_4757,1972 Alfa Romeo GTA,S18_4522,1904 Buick Runabout,7,25,25,0.2800,0.2800
+S10_4757,1972 Alfa Romeo GTA,S24_3949,Corsair F4U ( Bird Cage),7,25,25,0.2800,0.2800
+S10_4757,1972 Alfa Romeo GTA,S700_4002,American Airlines: MD-11S,7,25,25,0.2800,0.2800
+S10_4962,1962 LanciaA Delta 16V,S24_2840,1958 Chevy Corvette Limited Edition,7,25,27,0.2800,0.2593
+S12_1099,1968 Ford Mustang,S18_1129,1993 Mazda RX-7,7,26,25,0.2692,0.2800
+S12_1108,2001 Ferrari Enzo,S700_3962,The Queen Mary,7,26,22,0.2692,0.3182
+S12_1666,1958 Setra Bus,S18_3320,1917 Maxwell Touring Car,7,26,27,0.2692,0.2593
+S12_2823,2002 Suzuki XREO,S12_3990,1970 Plymouth Hemi Cuda,7,27,26,0.2593,0.2692
+S12_2823,2002 Suzuki XREO,S18_3278,1969 Dodge Super Bee,7,27,27,0.2593,0.2593
+S12_2823,2002 Suzuki XREO,S18_4721,1957 Corvette Convertible,7,27,27,0.2593,0.2593
+S12_2823,2002 Suzuki XREO,S24_4620,1961 Chevrolet Impala,7,27,27,0.2593,0.2593
+S12_2823,2002 Suzuki XREO,S32_1374,1997 BMW F650 ST,7,27,26,0.2593,0.2692
+S12_3148,1969 Corvair Monza,S72_3212,Pont Yacht,7,26,22,0.2692,0.3182
+S12_3380,1968 Dodge Charger,S18_1984,1995 Honda Civic,7,26,25,0.2692,0.2800
+S12_3380,1968 Dodge Charger,S18_3782,1957 Vespa GS150,7,26,27,0.2692,0.2593
+S12_3891,1969 Ford Falcon,S700_1138,The Schooner Bluenose,7,26,24,0.2692,0.2917
+S12_3891,1969 Ford Falcon,S700_3962,The Queen Mary,7,26,22,0.2692,0.3182
+S12_3990,1970 Plymouth Hemi Cuda,S18_1984,1995 Honda Civic,7,26,25,0.2692,0.2800
+S12_3990,1970 Plymouth Hemi Cuda,S32_4485,1974 Ducati 350 Mk3 Desmo,7,26,27,0.2692,0.2593
+S12_3990,1970 Plymouth Hemi Cuda,S50_4713,2002 Yamaha YZR M1,7,26,27,0.2692,0.2593
+S12_4473,1957 Chevy Pickup,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,7,27,26,0.2593,0.2692
+S12_4675,1969 Dodge Charger,S18_2870,1999 Indy 500 Monte Carlo SS,7,26,23,0.2692,0.3043
+S12_4675,1969 Dodge Charger,S18_3685,1948 Porsche Type 356 Roadster,7,26,22,0.2692,0.3182
+S12_4675,1969 Dodge Charger,S18_4721,1957 Corvette Convertible,7,26,27,0.2692,0.2593
+S18_1129,1993 Mazda RX-7,S18_3278,1969 Dodge Super Bee,7,25,27,0.2800,0.2593
+S18_1129,1993 Mazda RX-7,S18_3482,1976 Ford Gran Torino,7,25,27,0.2800,0.2593
+S18_1129,1993 Mazda RX-7,S24_1046,1970 Chevy Chevelle SS 454,7,25,22,0.2800,0.3182
+S18_1129,1993 Mazda RX-7,S24_3432,2002 Chevy Corvette,7,25,23,0.2800,0.3043
+S18_1589,1965 Aston Martin DB5,S18_1889,1948 Porsche 356-A Roadster,7,22,26,0.3182,0.2692
+S18_1589,1965 Aston Martin DB5,S18_4933,1957 Ford Thunderbird,7,22,21,0.3182,0.3333
+S18_1662,1980s Black Hawk Helicopter,S18_2581,P-51-D Mustang,7,24,24,0.2917,0.2917
+S18_1662,1980s Black Hawk Helicopter,S32_4289,1928 Ford Phaeton Deluxe,7,24,25,0.2917,0.2800
+S18_2248,1911 Ford Town Car,S24_1628,1966 Shelby Cobra 427 S/C,7,22,22,0.3182,0.3182
+S18_2325,1932 Model A Ford J-Coupe,S18_2957,1934 Ford V8 Coupe,7,26,27,0.2692,0.2593
+S18_2325,1932 Model A Ford J-Coupe,S18_3136,18th Century Vintage Horse Carriage,7,26,27,0.2692,0.2593
+S18_2432,1926 Ford Fire Engine,S18_2957,1934 Ford V8 Coupe,7,26,27,0.2692,0.2593
+S18_2432,1926 Ford Fire Engine,S18_3136,18th Century Vintage Horse Carriage,7,26,27,0.2692,0.2593
+S18_2432,1926 Ford Fire Engine,S24_4048,1992 Porsche Cayenne Turbo Silver,7,26,26,0.2692,0.2692
+S18_2795,1928 Mercedes-Benz SSK,S18_4933,1957 Ford Thunderbird,7,26,21,0.2692,0.3333
+S18_2957,1934 Ford V8 Coupe,S18_4600,1940s Ford truck,7,27,25,0.2593,0.2800
+S18_2957,1934 Ford V8 Coupe,S24_1937,1939 Chevrolet Deluxe Coupe,7,27,26,0.2593,0.2692
+S18_2957,1934 Ford V8 Coupe,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,7,27,26,0.2593,0.2692
+S18_2957,1934 Ford V8 Coupe,S700_2824,1982 Camaro Z28,7,27,26,0.2593,0.2692
+S18_3029,1999 Yamaha Speed Boat,S700_3505,The Titanic,7,22,22,0.3182,0.3182
+S18_3029,1999 Yamaha Speed Boat,S700_3962,The Queen Mary,7,22,22,0.3182,0.3182
+S18_3029,1999 Yamaha Speed Boat,S72_3212,Pont Yacht,7,22,22,0.3182,0.3182
+S18_3136,18th Century Vintage Horse Carriage,S24_1937,1939 Chevrolet Deluxe Coupe,7,27,26,0.2593,0.2692
+S18_3232,1992 Ferrari 360 Spider red,S18_3278,1969 Dodge Super Bee,7,50,27,0.1400,0.2593
+S18_3232,1992 Ferrari 360 Spider red,S18_3482,1976 Ford Gran Torino,7,50,27,0.1400,0.2593
+S18_3232,1992 Ferrari 360 Spider red,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,7,50,26,0.1400,0.2692
+S18_3232,1992 Ferrari 360 Spider red,S700_2824,1982 Camaro Z28,7,50,26,0.1400,0.2692
+S18_3782,1957 Vespa GS150,S24_2972,1982 Lamborghini Diablo,7,27,25,0.2593,0.2800
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_3151,1912 Ford Model T Delivery Wagon,7,24,24,0.2917,0.2917
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_1138,The Schooner Bluenose,7,24,24,0.2917,0.2917
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_3167,F/A 18 Hornet 1/72,7,24,24,0.2917,0.2917
+S18_4027,1970 Triumph Spitfire,S18_4522,1904 Buick Runabout,7,26,25,0.2692,0.2800
+S18_4600,1940s Ford truck,S24_2840,1958 Chevy Corvette Limited Edition,7,25,27,0.2800,0.2593
+S24_1444,1970 Dodge Coronet,S32_1268,1980’s GM Manhattan Express,7,27,26,0.2593,0.2692
+S24_1578,1997 BMW R 1100 S,S24_1785,1928 British Royal Navy Airplane,7,27,24,0.2593,0.2917
+S24_1628,1966 Shelby Cobra 427 S/C,S24_2972,1982 Lamborghini Diablo,7,22,25,0.3182,0.2800
+S24_1628,1966 Shelby Cobra 427 S/C,S24_3856,1956 Porsche 356A Coupe,7,22,26,0.3182,0.2692
+S24_1785,1928 British Royal Navy Airplane,S24_2841,1900s Vintage Bi-Plane,7,24,24,0.2917,0.2917
+S24_2022,1938 Cadillac V-16 Presidential Limousine,S24_2766,1949 Jaguar XK 120,7,26,23,0.2692,0.3043
+S24_2022,1938 Cadillac V-16 Presidential Limousine,S24_3191,1969 Chevrolet Camaro Z28,7,26,23,0.2692,0.3043
+S24_2300,1962 Volkswagen Microbus,S24_4258,1936 Chrysler Airflow,7,26,27,0.2692,0.2593
+S24_2840,1958 Chevy Corvette Limited Edition,S700_2824,1982 Camaro Z28,7,27,26,0.2593,0.2692
+S24_2841,1900s Vintage Bi-Plane,S50_1341,1930 Buick Marquette Phaeton,7,24,25,0.2917,0.2800
+S24_2841,1900s Vintage Bi-Plane,S700_1691,American Airlines: B767-300,7,24,25,0.2917,0.2800
+S24_2841,1900s Vintage Bi-Plane,S700_2610,The USS Constitution Ship,7,24,22,0.2917,0.3182
+S24_2972,1982 Lamborghini Diablo,S32_2206,1982 Ducati 996 R,7,25,27,0.2800,0.2593
+S24_3949,Corsair F4U ( Bird Cage),S32_1374,1997 BMW F650 ST,7,25,26,0.2800,0.2692
+S24_4258,1936 Chrysler Airflow,S32_1268,1980’s GM Manhattan Express,7,27,26,0.2593,0.2692
+S32_1374,1997 BMW F650 ST,S700_4002,American Airlines: MD-11S,7,26,25,0.2692,0.2800
+S32_2509,1954 Greyhound Scenicruiser,S50_1514,1962 City of Detroit Streetcar,7,27,26,0.2593,0.2692
+S50_1341,1930 Buick Marquette Phaeton,S700_2047,HMS Bounty,7,25,24,0.2800,0.2917
+S50_1514,1962 City of Detroit Streetcar,S700_3505,The Titanic,7,26,22,0.2692,0.3182
+S700_1691,American Airlines: B767-300,S700_2047,HMS Bounty,7,25,24,0.2800,0.2917
+S700_3167,F/A 18 Hornet 1/72,S72_1253,Boeing X-32A JSF,7,24,24,0.2917,0.2917
+S10_1678,1969 Harley Davidson Ultimate Chopper,S12_1099,1968 Ford Mustang,6,27,26,0.2222,0.2308
+S10_1678,1969 Harley Davidson Ultimate Chopper,S18_2581,P-51-D Mustang,6,27,24,0.2222,0.2500
+S10_1678,1969 Harley Davidson Ultimate Chopper,S18_3782,1957 Vespa GS150,6,27,27,0.2222,0.2222
+S10_1678,1969 Harley Davidson Ultimate Chopper,S32_4289,1928 Ford Phaeton Deluxe,6,27,25,0.2222,0.2400
+S10_1678,1969 Harley Davidson Ultimate Chopper,S50_1341,1930 Buick Marquette Phaeton,6,27,25,0.2222,0.2400
+S10_1678,1969 Harley Davidson Ultimate Chopper,S700_1691,American Airlines: B767-300,6,27,25,0.2222,0.2400
+S10_1678,1969 Harley Davidson Ultimate Chopper,S700_3167,F/A 18 Hornet 1/72,6,27,24,0.2222,0.2500
+S10_2016,1996 Moto Guzzi 1100i,S24_3949,Corsair F4U ( Bird Cage),6,27,25,0.2222,0.2400
+S10_2016,1996 Moto Guzzi 1100i,S700_2466,America West Airlines B757-200,6,27,25,0.2222,0.2400
+S10_2016,1996 Moto Guzzi 1100i,S700_4002,American Airlines: MD-11S,6,27,25,0.2222,0.2400
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S700_3167,F/A 18 Hornet 1/72,6,27,24,0.2222,0.2500
+S10_4962,1962 LanciaA Delta 16V,S12_4473,1957 Chevy Pickup,6,25,27,0.2400,0.2222
+S12_1099,1968 Ford Mustang,S18_1984,1995 Honda Civic,6,26,25,0.2308,0.2400
+S12_1108,2001 Ferrari Enzo,S12_4473,1957 Chevy Pickup,6,26,27,0.2308,0.2222
+S12_1108,2001 Ferrari Enzo,S700_1138,The Schooner Bluenose,6,26,24,0.2308,0.2500
+S12_1108,2001 Ferrari Enzo,S700_3505,The Titanic,6,26,22,0.2308,0.2727
+S12_1666,1958 Setra Bus,S18_1367,1936 Mercedes-Benz 500K Special Roadster,6,26,27,0.2308,0.2222
+S12_1666,1958 Setra Bus,S24_4258,1936 Chrysler Airflow,6,26,27,0.2308,0.2222
+S12_3148,1969 Corvair Monza,S18_2319,1964 Mercedes Tour Bus,6,26,26,0.2308,0.2308
+S12_3148,1969 Corvair Monza,S24_2300,1962 Volkswagen Microbus,6,26,26,0.2308,0.2308
+S12_3148,1969 Corvair Monza,S24_2840,1958 Chevy Corvette Limited Edition,6,26,27,0.2308,0.2222
+S12_3148,1969 Corvair Monza,S700_2824,1982 Camaro Z28,6,26,26,0.2308,0.2308
+S12_3148,1969 Corvair Monza,S700_3962,The Queen Mary,6,26,22,0.2308,0.2727
+S12_3891,1969 Ford Falcon,S12_4473,1957 Chevy Pickup,6,26,27,0.2308,0.2222
+S12_3891,1969 Ford Falcon,S24_3151,1912 Ford Model T Delivery Wagon,6,26,24,0.2308,0.2500
+S12_3891,1969 Ford Falcon,S700_3505,The Titanic,6,26,22,0.2308,0.2727
+S12_4473,1957 Chevy Pickup,S18_4668,1939 Cadillac Limousine,6,27,26,0.2222,0.2308
+S12_4675,1969 Dodge Charger,S18_1589,1965 Aston Martin DB5,6,26,22,0.2308,0.2727
+S18_1097,1940 Ford Pickup Truck,S18_1342,1937 Lincoln Berline,6,26,27,0.2308,0.2222
+S18_1129,1993 Mazda RX-7,S18_4721,1957 Corvette Convertible,6,25,27,0.2400,0.2222
+S18_1129,1993 Mazda RX-7,S24_2766,1949 Jaguar XK 120,6,25,23,0.2400,0.2609
+S18_1129,1993 Mazda RX-7,S24_3191,1969 Chevrolet Camaro Z28,6,25,23,0.2400,0.2609
+S18_1129,1993 Mazda RX-7,S24_4620,1961 Chevrolet Impala,6,25,27,0.2400,0.2222
+S18_1342,1937 Lincoln Berline,S18_4933,1957 Ford Thunderbird,6,27,21,0.2222,0.2857
+S18_1342,1937 Lincoln Berline,S24_2887,1952 Citroen-15CV,6,27,22,0.2222,0.2727
+S18_1589,1965 Aston Martin DB5,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,6,22,22,0.2727,0.2727
+S18_1662,1980s Black Hawk Helicopter,S24_4278,1900s Vintage Tri-Plane,6,24,25,0.2500,0.2400
+S18_1662,1980s Black Hawk Helicopter,S700_2610,The USS Constitution Ship,6,24,22,0.2500,0.2727
+S18_1749,1917 Grand Touring Sedan,S24_1628,1966 Shelby Cobra 427 S/C,6,22,22,0.2727,0.2727
+S18_1889,1948 Porsche 356-A Roadster,S18_3782,1957 Vespa GS150,6,26,27,0.2308,0.2222
+S18_1889,1948 Porsche 356-A Roadster,S24_1628,1966 Shelby Cobra 427 S/C,6,26,22,0.2308,0.2727
+S18_1984,1995 Honda Civic,S18_3278,1969 Dodge Super Bee,6,25,27,0.2400,0.2222
+S18_1984,1995 Honda Civic,S18_3482,1976 Ford Gran Torino,6,25,27,0.2400,0.2222
+S18_1984,1995 Honda Civic,S24_2766,1949 Jaguar XK 120,6,25,23,0.2400,0.2609
+S18_1984,1995 Honda Civic,S24_3191,1969 Chevrolet Camaro Z28,6,25,23,0.2400,0.2609
+S18_2238,1998 Chrysler Plymouth Prowler,S700_2824,1982 Camaro Z28,6,27,26,0.2222,0.2308
+S18_2319,1964 Mercedes Tour Bus,S18_4668,1939 Cadillac Limousine,6,26,26,0.2308,0.2308
+S18_2325,1932 Model A Ford J-Coupe,S24_4258,1936 Chrysler Airflow,6,26,27,0.2308,0.2222
+S18_2625,1936 Harley Davidson El Knucklehead,S32_4289,1928 Ford Phaeton Deluxe,6,27,25,0.2222,0.2400
+S18_2625,1936 Harley Davidson El Knucklehead,S50_1341,1930 Buick Marquette Phaeton,6,27,25,0.2222,0.2400
+S18_2625,1936 Harley Davidson El Knucklehead,S700_1691,American Airlines: B767-300,6,27,25,0.2222,0.2400
+S18_2625,1936 Harley Davidson El Knucklehead,S700_3167,F/A 18 Hornet 1/72,6,27,24,0.2222,0.2500
+S18_2795,1928 Mercedes-Benz SSK,S24_2887,1952 Citroen-15CV,6,26,22,0.2308,0.2727
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_2887,1952 Citroen-15CV,6,23,22,0.2609,0.2727
+S18_2949,1913 Ford Model T Speedster,S24_1937,1939 Chevrolet Deluxe Coupe,6,27,26,0.2222,0.2308
+S18_3029,1999 Yamaha Speed Boat,S700_3167,F/A 18 Hornet 1/72,6,22,24,0.2727,0.2500
+S18_3140,1903 Ford Model A,S50_1392,Diamond T620 Semi-Skirted Tanker,6,24,27,0.2500,0.2222
+S18_3259,Collectable Wooden Train,S24_3816,1940 Ford Delivery Sedan,6,24,24,0.2500,0.2500
+S18_3259,Collectable Wooden Train,S50_1392,Diamond T620 Semi-Skirted Tanker,6,24,27,0.2500,0.2222
+S18_3320,1917 Maxwell Touring Car,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,6,27,22,0.2222,0.2727
+S18_3320,1917 Maxwell Touring Car,S18_4600,1940s Ford truck,6,27,25,0.2222,0.2400
+S18_3320,1917 Maxwell Touring Car,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,6,27,26,0.2222,0.2308
+S18_3782,1957 Vespa GS150,S24_1578,1997 BMW R 1100 S,6,27,27,0.2222,0.2222
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S50_1341,1930 Buick Marquette Phaeton,6,24,25,0.2500,0.2400
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_1691,American Airlines: B767-300,6,24,25,0.2500,0.2400
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_3505,The Titanic,6,24,22,0.2500,0.2727
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_3962,The Queen Mary,6,24,22,0.2500,0.2727
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S72_3212,Pont Yacht,6,24,22,0.2500,0.2727
+S18_4027,1970 Triumph Spitfire,S24_2011,18th century schooner,6,26,24,0.2308,0.2500
+S24_1046,1970 Chevy Chevelle SS 454,S24_2022,1938 Cadillac V-16 Presidential Limousine,6,22,26,0.2727,0.2308
+S24_1578,1997 BMW R 1100 S,S24_4278,1900s Vintage Tri-Plane,6,27,25,0.2222,0.2400
+S24_1785,1928 British Royal Navy Airplane,S24_3420,1937 Horch 930V Limousine,6,24,24,0.2500,0.2500
+S24_1937,1939 Chevrolet Deluxe Coupe,S24_4258,1936 Chrysler Airflow,6,26,27,0.2308,0.2222
+S24_2000,1960 BSA Gold Star DBD34,S24_3949,Corsair F4U ( Bird Cage),6,28,25,0.2143,0.2400
+S24_2000,1960 BSA Gold Star DBD34,S700_4002,American Airlines: MD-11S,6,28,25,0.2143,0.2400
+S24_2022,1938 Cadillac V-16 Presidential Limousine,S24_3432,2002 Chevy Corvette,6,26,23,0.2308,0.2609
+S24_2840,1958 Chevy Corvette Limited Edition,S50_1514,1962 City of Detroit Streetcar,6,27,26,0.2222,0.2308
+S24_3151,1912 Ford Model T Delivery Wagon,S700_2047,HMS Bounty,6,24,24,0.2500,0.2500
+S24_3151,1912 Ford Model T Delivery Wagon,S72_1253,Boeing X-32A JSF,6,24,24,0.2500,0.2500
+S24_3420,1937 Horch 930V Limousine,S32_4289,1928 Ford Phaeton Deluxe,6,24,25,0.2500,0.2400
+S24_3420,1937 Horch 930V Limousine,S700_2610,The USS Constitution Ship,6,24,22,0.2500,0.2727
+S24_3816,1940 Ford Delivery Sedan,S700_2466,America West Airlines B757-200,6,24,25,0.2500,0.2400
+S24_3949,Corsair F4U ( Bird Cage),S700_2610,The USS Constitution Ship,6,25,22,0.2400,0.2727
+S32_1268,1980’s GM Manhattan Express,S50_1392,Diamond T620 Semi-Skirted Tanker,6,26,27,0.2308,0.2222
+S32_2509,1954 Greyhound Scenicruiser,S700_2824,1982 Camaro Z28,6,27,26,0.2222,0.2308
+S50_1341,1930 Buick Marquette Phaeton,S72_1253,Boeing X-32A JSF,6,25,24,0.2400,0.2500
+S50_1514,1962 City of Detroit Streetcar,S700_1138,The Schooner Bluenose,6,26,24,0.2308,0.2500
+S700_1138,The Schooner Bluenose,S700_2047,HMS Bounty,6,24,24,0.2500,0.2500
+S700_1138,The Schooner Bluenose,S72_1253,Boeing X-32A JSF,6,24,24,0.2500,0.2500
+S700_1691,American Airlines: B767-300,S72_1253,Boeing X-32A JSF,6,25,24,0.2400,0.2500
+S700_2610,The USS Constitution Ship,S700_4002,American Airlines: MD-11S,6,22,25,0.2727,0.2400
+S10_1678,1969 Harley Davidson Ultimate Chopper,S12_3990,1970 Plymouth Hemi Cuda,5,27,26,0.1852,0.1923
+S10_1949,1952 Alpine Renault 1300,S18_2795,1928 Mercedes-Benz SSK,5,27,26,0.1852,0.1923
+S10_1949,1952 Alpine Renault 1300,S24_1937,1939 Chevrolet Deluxe Coupe,5,27,26,0.1852,0.1923
+S10_1949,1952 Alpine Renault 1300,S24_2022,1938 Cadillac V-16 Presidential Limousine,5,27,26,0.1852,0.1923
+S10_1949,1952 Alpine Renault 1300,S24_2300,1962 Volkswagen Microbus,5,27,26,0.1852,0.1923
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S18_3782,1957 Vespa GS150,5,27,27,0.1852,0.1852
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_3949,Corsair F4U ( Bird Cage),5,27,25,0.1852,0.2000
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S700_2466,America West Airlines B757-200,5,27,25,0.1852,0.2000
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S700_4002,American Airlines: MD-11S,5,27,25,0.1852,0.2000
+S10_4757,1972 Alfa Romeo GTA,S50_1514,1962 City of Detroit Streetcar,5,25,26,0.2000,0.1923
+S10_4757,1972 Alfa Romeo GTA,S700_1938,The Mayflower,5,25,23,0.2000,0.2174
+S10_4757,1972 Alfa Romeo GTA,S700_2466,America West Airlines B757-200,5,25,25,0.2000,0.2000
+S10_4962,1962 LanciaA Delta 16V,S18_1367,1936 Mercedes-Benz 500K Special Roadster,5,25,27,0.2000,0.1852
+S12_1099,1968 Ford Mustang,S24_1578,1997 BMW R 1100 S,5,26,27,0.1923,0.1852
+S12_1099,1968 Ford Mustang,S24_2000,1960 BSA Gold Star DBD34,5,26,28,0.1923,0.1786
+S12_1108,2001 Ferrari Enzo,S24_3151,1912 Ford Model T Delivery Wagon,5,26,24,0.1923,0.2083
+S12_1108,2001 Ferrari Enzo,S32_2509,1954 Greyhound Scenicruiser,5,26,27,0.1923,0.1852
+S12_2823,2002 Suzuki XREO,S700_2834,ATA: B757-300,5,27,26,0.1852,0.1923
+S12_3148,1969 Corvair Monza,S18_3232,1992 Ferrari 360 Spider red,5,26,50,0.1923,0.1000
+S12_3148,1969 Corvair Monza,S18_4668,1939 Cadillac Limousine,5,26,26,0.1923,0.1923
+S12_3148,1969 Corvair Monza,S24_4258,1936 Chrysler Airflow,5,26,27,0.1923,0.1852
+S12_3148,1969 Corvair Monza,S32_1268,1980’s GM Manhattan Express,5,26,26,0.1923,0.1923
+S12_3148,1969 Corvair Monza,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,5,26,26,0.1923,0.1923
+S12_3148,1969 Corvair Monza,S700_1138,The Schooner Bluenose,5,26,24,0.1923,0.2083
+S12_3148,1969 Corvair Monza,S700_3505,The Titanic,5,26,22,0.1923,0.2273
+S12_3380,1968 Dodge Charger,S18_2870,1999 Indy 500 Monte Carlo SS,5,26,23,0.1923,0.2174
+S12_3380,1968 Dodge Charger,S18_3685,1948 Porsche Type 356 Roadster,5,26,22,0.1923,0.2273
+S12_3380,1968 Dodge Charger,S24_2360,1982 Ducati 900 Monster,5,26,27,0.1923,0.1852
+S12_3380,1968 Dodge Charger,S32_2206,1982 Ducati 996 R,5,26,27,0.1923,0.1852
+S12_3891,1969 Ford Falcon,S32_2509,1954 Greyhound Scenicruiser,5,26,27,0.1923,0.1852
+S12_3990,1970 Plymouth Hemi Cuda,S24_1578,1997 BMW R 1100 S,5,26,27,0.1923,0.1852
+S12_4473,1957 Chevy Pickup,S50_1514,1962 City of Detroit Streetcar,5,27,26,0.1852,0.1923
+S12_4675,1969 Dodge Charger,S18_3782,1957 Vespa GS150,5,26,27,0.1923,0.1852
+S12_4675,1969 Dodge Charger,S24_1628,1966 Shelby Cobra 427 S/C,5,26,22,0.1923,0.2273
+S18_1097,1940 Ford Pickup Truck,S18_2795,1928 Mercedes-Benz SSK,5,26,26,0.1923,0.1923
+S18_1097,1940 Ford Pickup Truck,S24_1937,1939 Chevrolet Deluxe Coupe,5,26,26,0.1923,0.1923
+S18_1097,1940 Ford Pickup Truck,S24_2022,1938 Cadillac V-16 Presidential Limousine,5,26,26,0.1923,0.1923
+S18_1097,1940 Ford Pickup Truck,S24_2300,1962 Volkswagen Microbus,5,26,26,0.1923,0.1923
+S18_1342,1937 Lincoln Berline,S24_2766,1949 Jaguar XK 120,5,27,23,0.1852,0.2174
+S18_1342,1937 Lincoln Berline,S24_3191,1969 Chevrolet Camaro Z28,5,27,23,0.1852,0.2174
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_2432,1926 Ford Fire Engine,5,27,26,0.1852,0.1923
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_4933,1957 Ford Thunderbird,5,27,21,0.1852,0.2381
+S18_1589,1965 Aston Martin DB5,S18_1749,1917 Grand Touring Sedan,5,22,22,0.2273,0.2273
+S18_1589,1965 Aston Martin DB5,S24_3371,1971 Alpine Renault 1600s,5,22,26,0.2273,0.1923
+S18_1662,1980s Black Hawk Helicopter,S700_2834,ATA: B757-300,5,24,26,0.2083,0.1923
+S18_1749,1917 Grand Touring Sedan,S24_4258,1936 Chrysler Airflow,5,22,27,0.2273,0.1852
+S18_1984,1995 Honda Civic,S18_4721,1957 Corvette Convertible,5,25,27,0.2000,0.1852
+S18_1984,1995 Honda Civic,S24_4620,1961 Chevrolet Impala,5,25,27,0.2000,0.1852
+S18_2238,1998 Chrysler Plymouth Prowler,S18_4600,1940s Ford truck,5,27,25,0.1852,0.2000
+S18_2248,1911 Ford Town Car,S18_2957,1934 Ford V8 Coupe,5,22,27,0.2273,0.1852
+S18_2248,1911 Ford Town Car,S18_3136,18th Century Vintage Horse Carriage,5,22,27,0.2273,0.1852
+S18_2248,1911 Ford Town Car,S24_4258,1936 Chrysler Airflow,5,22,27,0.2273,0.1852
+S18_2319,1964 Mercedes Tour Bus,S50_1514,1962 City of Detroit Streetcar,5,26,26,0.1923,0.1923
+S18_2325,1932 Model A Ford J-Coupe,S18_2949,1913 Ford Model T Speedster,5,26,27,0.1923,0.1852
+S18_2325,1932 Model A Ford J-Coupe,S24_1628,1966 Shelby Cobra 427 S/C,5,26,22,0.1923,0.2273
+S18_2581,P-51-D Mustang,S24_2841,1900s Vintage Bi-Plane,5,24,24,0.2083,0.2083
+S18_2625,1936 Harley Davidson El Knucklehead,S24_3949,Corsair F4U ( Bird Cage),5,27,25,0.1852,0.2000
+S18_2625,1936 Harley Davidson El Knucklehead,S700_2466,America West Airlines B757-200,5,27,25,0.1852,0.2000
+S18_2625,1936 Harley Davidson El Knucklehead,S700_4002,American Airlines: MD-11S,5,27,25,0.1852,0.2000
+S18_2795,1928 Mercedes-Benz SSK,S24_2766,1949 Jaguar XK 120,5,26,23,0.1923,0.2174
+S18_2795,1928 Mercedes-Benz SSK,S24_3191,1969 Chevrolet Camaro Z28,5,26,23,0.1923,0.2174
+S18_2870,1999 Indy 500 Monte Carlo SS,S18_4933,1957 Ford Thunderbird,5,23,21,0.2174,0.2381
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_3371,1971 Alpine Renault 1600s,5,23,26,0.2174,0.1923
+S18_2957,1934 Ford V8 Coupe,S24_3969,1936 Mercedes Benz 500k Roadster,5,27,24,0.1852,0.2083
+S18_3029,1999 Yamaha Speed Boat,S18_4522,1904 Buick Runabout,5,22,25,0.2273,0.2000
+S18_3029,1999 Yamaha Speed Boat,S24_2011,18th century schooner,5,22,24,0.2273,0.2083
+S18_3029,1999 Yamaha Speed Boat,S50_1341,1930 Buick Marquette Phaeton,5,22,25,0.2273,0.2000
+S18_3029,1999 Yamaha Speed Boat,S700_1691,American Airlines: B767-300,5,22,25,0.2273,0.2000
+S18_3136,18th Century Vintage Horse Carriage,S24_3969,1936 Mercedes Benz 500k Roadster,5,27,24,0.1852,0.2083
+S18_3140,1903 Ford Model A,S24_3816,1940 Ford Delivery Sedan,5,24,24,0.2083,0.2083
+S18_3140,1903 Ford Model A,S24_4048,1992 Porsche Cayenne Turbo Silver,5,24,26,0.2083,0.1923
+S18_3232,1992 Ferrari 360 Spider red,S18_4668,1939 Cadillac Limousine,5,50,26,0.1000,0.1923
+S18_3232,1992 Ferrari 360 Spider red,S18_4721,1957 Corvette Convertible,5,50,27,0.1000,0.1852
+S18_3232,1992 Ferrari 360 Spider red,S24_1046,1970 Chevy Chevelle SS 454,5,50,22,0.1000,0.2273
+S18_3232,1992 Ferrari 360 Spider red,S24_3432,2002 Chevy Corvette,5,50,23,0.1000,0.2174
+S18_3232,1992 Ferrari 360 Spider red,S24_4620,1961 Chevrolet Impala,5,50,27,0.1000,0.1852
+S18_3232,1992 Ferrari 360 Spider red,S50_1514,1962 City of Detroit Streetcar,5,50,26,0.1000,0.1923
+S18_3259,Collectable Wooden Train,S24_1444,1970 Dodge Coronet,5,24,27,0.2083,0.1852
+S18_3259,Collectable Wooden Train,S24_4048,1992 Porsche Cayenne Turbo Silver,5,24,26,0.2083,0.1923
+S18_3320,1917 Maxwell Touring Car,S700_2824,1982 Camaro Z28,5,27,26,0.1852,0.1923
+S18_3685,1948 Porsche Type 356 Roadster,S24_2887,1952 Citroen-15CV,5,22,22,0.2273,0.2273
+S18_3685,1948 Porsche Type 356 Roadster,S24_3371,1971 Alpine Renault 1600s,5,22,26,0.2273,0.1923
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_1785,1928 British Royal Navy Airplane,5,24,24,0.2083,0.2083
+S18_4027,1970 Triumph Spitfire,S700_3962,The Queen Mary,5,26,22,0.1923,0.2273
+S18_4027,1970 Triumph Spitfire,S72_3212,Pont Yacht,5,26,22,0.1923,0.2273
+S18_4600,1940s Ford truck,S24_4258,1936 Chrysler Airflow,5,25,27,0.2000,0.1852
+S24_1628,1966 Shelby Cobra 427 S/C,S24_3969,1936 Mercedes Benz 500k Roadster,5,22,24,0.2273,0.2083
+S24_1785,1928 British Royal Navy Airplane,S700_2047,HMS Bounty,5,24,24,0.2083,0.2083
+S24_2000,1960 BSA Gold Star DBD34,S24_2360,1982 Ducati 900 Monster,5,28,27,0.1786,0.1852
+S24_2360,1982 Ducati 900 Monster,S24_3856,1956 Porsche 356A Coupe,5,27,26,0.1852,0.1923
+S24_2840,1958 Chevy Corvette Limited Edition,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,5,27,26,0.1852,0.1923
+S24_2841,1900s Vintage Bi-Plane,S24_3151,1912 Ford Model T Delivery Wagon,5,24,24,0.2083,0.2083
+S24_2841,1900s Vintage Bi-Plane,S32_4289,1928 Ford Phaeton Deluxe,5,24,25,0.2083,0.2000
+S24_2841,1900s Vintage Bi-Plane,S700_1138,The Schooner Bluenose,5,24,24,0.2083,0.2083
+S24_3151,1912 Ford Model T Delivery Wagon,S50_1514,1962 City of Detroit Streetcar,5,24,26,0.2083,0.1923
+S24_3420,1937 Horch 930V Limousine,S24_4278,1900s Vintage Tri-Plane,5,24,25,0.2083,0.2000
+S24_3856,1956 Porsche 356A Coupe,S32_4485,1974 Ducati 350 Mk3 Desmo,5,26,27,0.1923,0.1852
+S24_3969,1936 Mercedes Benz 500k Roadster,S24_4258,1936 Chrysler Airflow,5,24,27,0.2083,0.1852
+S32_3207,1950's Chicago Surface Lines Streetcar,S700_1938,The Mayflower,5,26,23,0.1923,0.2174
+S32_4289,1928 Ford Phaeton Deluxe,S700_2047,HMS Bounty,5,25,24,0.2000,0.2083
+S10_1678,1969 Harley Davidson Ultimate Chopper,S18_3278,1969 Dodge Super Bee,4,27,27,0.1481,0.1481
+S10_1678,1969 Harley Davidson Ultimate Chopper,S18_4721,1957 Corvette Convertible,4,27,27,0.1481,0.1481
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_1785,1928 British Royal Navy Airplane,4,27,24,0.1481,0.1667
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_4620,1961 Chevrolet Impala,4,27,27,0.1481,0.1481
+S10_1678,1969 Harley Davidson Ultimate Chopper,S700_2466,America West Airlines B757-200,4,27,25,0.1481,0.1600
+S10_1949,1952 Alpine Renault 1300,S18_2325,1932 Model A Ford J-Coupe,4,27,26,0.1481,0.1538
+S10_2016,1996 Moto Guzzi 1100i,S24_2360,1982 Ducati 900 Monster,4,27,27,0.1481,0.1481
+S10_2016,1996 Moto Guzzi 1100i,S32_2206,1982 Ducati 996 R,4,27,27,0.1481,0.1481
+S10_2016,1996 Moto Guzzi 1100i,S32_4485,1974 Ducati 350 Mk3 Desmo,4,27,27,0.1481,0.1481
+S10_2016,1996 Moto Guzzi 1100i,S50_4713,2002 Yamaha YZR M1,4,27,27,0.1481,0.1481
+S10_4757,1972 Alfa Romeo GTA,S12_1108,2001 Ferrari Enzo,4,25,26,0.1600,0.1538
+S10_4757,1972 Alfa Romeo GTA,S18_3140,1903 Ford Model A,4,25,24,0.1600,0.1667
+S10_4757,1972 Alfa Romeo GTA,S50_1392,Diamond T620 Semi-Skirted Tanker,4,25,27,0.1600,0.1481
+S10_4962,1962 LanciaA Delta 16V,S18_3320,1917 Maxwell Touring Car,4,25,27,0.1600,0.1481
+S12_1099,1968 Ford Mustang,S18_2625,1936 Harley Davidson El Knucklehead,4,26,27,0.1538,0.1481
+S12_1099,1968 Ford Mustang,S18_2870,1999 Indy 500 Monte Carlo SS,4,26,23,0.1538,0.1739
+S12_1099,1968 Ford Mustang,S18_3685,1948 Porsche Type 356 Roadster,4,26,22,0.1538,0.1818
+S12_1108,2001 Ferrari Enzo,S24_2300,1962 Volkswagen Microbus,4,26,26,0.1538,0.1538
+S12_1108,2001 Ferrari Enzo,S24_2840,1958 Chevy Corvette Limited Edition,4,26,27,0.1538,0.1481
+S12_1108,2001 Ferrari Enzo,S700_2610,The USS Constitution Ship,4,26,22,0.1538,0.1818
+S12_1108,2001 Ferrari Enzo,S700_2824,1982 Camaro Z28,4,26,26,0.1538,0.1538
+S12_1666,1958 Setra Bus,S18_2319,1964 Mercedes Tour Bus,4,26,26,0.1538,0.1538
+S12_1666,1958 Setra Bus,S18_3232,1992 Ferrari 360 Spider red,4,26,50,0.1538,0.0800
+S12_2823,2002 Suzuki XREO,S12_3380,1968 Dodge Charger,4,27,26,0.1481,0.1538
+S12_2823,2002 Suzuki XREO,S18_3482,1976 Ford Gran Torino,4,27,27,0.1481,0.1481
+S12_2823,2002 Suzuki XREO,S24_3371,1971 Alpine Renault 1600s,4,27,26,0.1481,0.1538
+S12_3148,1969 Corvair Monza,S24_3151,1912 Ford Model T Delivery Wagon,4,26,24,0.1538,0.1667
+S12_3380,1968 Dodge Charger,S18_1589,1965 Aston Martin DB5,4,26,22,0.1538,0.1818
+S12_3380,1968 Dodge Charger,S24_2000,1960 BSA Gold Star DBD34,4,26,28,0.1538,0.1429
+S12_3380,1968 Dodge Charger,S32_4485,1974 Ducati 350 Mk3 Desmo,4,26,27,0.1538,0.1481
+S12_3380,1968 Dodge Charger,S50_4713,2002 Yamaha YZR M1,4,26,27,0.1538,0.1481
+S12_3891,1969 Ford Falcon,S24_2840,1958 Chevy Corvette Limited Edition,4,26,27,0.1538,0.1481
+S12_3891,1969 Ford Falcon,S700_2610,The USS Constitution Ship,4,26,22,0.1538,0.1818
+S12_3990,1970 Plymouth Hemi Cuda,S18_2625,1936 Harley Davidson El Knucklehead,4,26,27,0.1538,0.1481
+S12_3990,1970 Plymouth Hemi Cuda,S18_2870,1999 Indy 500 Monte Carlo SS,4,26,23,0.1538,0.1739
+S12_3990,1970 Plymouth Hemi Cuda,S18_3685,1948 Porsche Type 356 Roadster,4,26,22,0.1538,0.1818
+S12_3990,1970 Plymouth Hemi Cuda,S24_2000,1960 BSA Gold Star DBD34,4,26,28,0.1538,0.1429
+S12_4473,1957 Chevy Pickup,S24_4258,1936 Chrysler Airflow,4,27,27,0.1481,0.1481
+S12_4675,1969 Dodge Charger,S24_2000,1960 BSA Gold Star DBD34,4,26,28,0.1538,0.1429
+S12_4675,1969 Dodge Charger,S24_2360,1982 Ducati 900 Monster,4,26,27,0.1538,0.1481
+S12_4675,1969 Dodge Charger,S32_2206,1982 Ducati 996 R,4,26,27,0.1538,0.1481
+S18_1097,1940 Ford Pickup Truck,S18_2325,1932 Model A Ford J-Coupe,4,26,26,0.1538,0.1538
+S18_1129,1993 Mazda RX-7,S18_3782,1957 Vespa GS150,4,25,27,0.1600,0.1481
+S18_1129,1993 Mazda RX-7,S24_2887,1952 Citroen-15CV,4,25,22,0.1600,0.1818
+S18_1129,1993 Mazda RX-7,S32_2206,1982 Ducati 996 R,4,25,27,0.1600,0.1481
+S18_1129,1993 Mazda RX-7,S50_4713,2002 Yamaha YZR M1,4,25,27,0.1600,0.1481
+S18_1342,1937 Lincoln Berline,S24_3432,2002 Chevy Corvette,4,27,23,0.1481,0.1739
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S18_4668,1939 Cadillac Limousine,4,27,26,0.1481,0.1538
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_2887,1952 Citroen-15CV,4,27,22,0.1481,0.1818
+S18_1589,1965 Aston Martin DB5,S18_2248,1911 Ford Town Car,4,22,22,0.1818,0.1818
+S18_1662,1980s Black Hawk Helicopter,S24_3151,1912 Ford Model T Delivery Wagon,4,24,24,0.1667,0.1667
+S18_1662,1980s Black Hawk Helicopter,S700_1138,The Schooner Bluenose,4,24,24,0.1667,0.1667
+S18_1749,1917 Grand Touring Sedan,S18_2870,1999 Indy 500 Monte Carlo SS,4,22,23,0.1818,0.1739
+S18_1749,1917 Grand Touring Sedan,S18_2957,1934 Ford V8 Coupe,4,22,27,0.1818,0.1481
+S18_1749,1917 Grand Touring Sedan,S18_3136,18th Century Vintage Horse Carriage,4,22,27,0.1818,0.1481
+S18_1889,1948 Porsche 356-A Roadster,S24_2000,1960 BSA Gold Star DBD34,4,26,28,0.1538,0.1429
+S18_1889,1948 Porsche 356-A Roadster,S32_2206,1982 Ducati 996 R,4,26,27,0.1538,0.1481
+S18_1984,1995 Honda Civic,S18_3782,1957 Vespa GS150,4,25,27,0.1600,0.1481
+S18_1984,1995 Honda Civic,S24_2887,1952 Citroen-15CV,4,25,22,0.1600,0.1818
+S18_1984,1995 Honda Civic,S32_2206,1982 Ducati 996 R,4,25,27,0.1600,0.1481
+S18_2238,1998 Chrysler Plymouth Prowler,S18_3259,Collectable Wooden Train,4,27,24,0.1481,0.1667
+S18_2238,1998 Chrysler Plymouth Prowler,S18_4668,1939 Cadillac Limousine,4,27,26,0.1481,0.1538
+S18_2238,1998 Chrysler Plymouth Prowler,S24_4258,1936 Chrysler Airflow,4,27,27,0.1481,0.1481
+S18_2238,1998 Chrysler Plymouth Prowler,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,4,27,26,0.1481,0.1538
+S18_2432,1926 Ford Fire Engine,S18_3320,1917 Maxwell Touring Car,4,26,27,0.1538,0.1481
+S18_2581,P-51-D Mustang,S24_3420,1937 Horch 930V Limousine,4,24,24,0.1667,0.1667
+S18_2625,1936 Harley Davidson El Knucklehead,S24_2360,1982 Ducati 900 Monster,4,27,27,0.1481,0.1481
+S18_2625,1936 Harley Davidson El Knucklehead,S32_2206,1982 Ducati 996 R,4,27,27,0.1481,0.1481
+S18_2625,1936 Harley Davidson El Knucklehead,S32_4485,1974 Ducati 350 Mk3 Desmo,4,27,27,0.1481,0.1481
+S18_2625,1936 Harley Davidson El Knucklehead,S50_4713,2002 Yamaha YZR M1,4,27,27,0.1481,0.1481
+S18_2795,1928 Mercedes-Benz SSK,S24_1046,1970 Chevy Chevelle SS 454,4,26,22,0.1538,0.1818
+S18_2795,1928 Mercedes-Benz SSK,S24_3432,2002 Chevy Corvette,4,26,23,0.1538,0.1739
+S18_2870,1999 Indy 500 Monte Carlo SS,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,4,23,22,0.1739,0.1818
+S18_2949,1913 Ford Model T Speedster,S32_1268,1980’s GM Manhattan Express,4,27,26,0.1481,0.1538
+S18_2957,1934 Ford V8 Coupe,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,4,27,22,0.1481,0.1818
+S18_3029,1999 Yamaha Speed Boat,S24_1785,1928 British Royal Navy Airplane,4,22,24,0.1818,0.1667
+S18_3136,18th Century Vintage Horse Carriage,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,4,27,22,0.1481,0.1818
+S18_3136,18th Century Vintage Horse Carriage,S32_1268,1980’s GM Manhattan Express,4,27,26,0.1481,0.1538
+S18_3140,1903 Ford Model A,S24_1444,1970 Dodge Coronet,4,24,27,0.1667,0.1481
+S18_3232,1992 Ferrari 360 Spider red,S24_2766,1949 Jaguar XK 120,4,50,23,0.0800,0.1739
+S18_3232,1992 Ferrari 360 Spider red,S24_3191,1969 Chevrolet Camaro Z28,4,50,23,0.0800,0.1739
+S18_3278,1969 Dodge Super Bee,S24_1578,1997 BMW R 1100 S,4,27,27,0.1481,0.1481
+S18_3320,1917 Maxwell Touring Car,S18_4933,1957 Ford Thunderbird,4,27,21,0.1481,0.1905
+S18_3685,1948 Porsche Type 356 Roadster,S18_4933,1957 Ford Thunderbird,4,22,21,0.1818,0.1905
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S18_4522,1904 Buick Runabout,4,24,25,0.1667,0.1600
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_2011,18th century schooner,4,24,24,0.1667,0.1667
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S32_4289,1928 Ford Phaeton Deluxe,4,24,25,0.1667,0.1600
+S18_4027,1970 Triumph Spitfire,S24_2300,1962 Volkswagen Microbus,4,26,26,0.1538,0.1538
+S18_4027,1970 Triumph Spitfire,S700_3505,The Titanic,4,26,22,0.1538,0.1818
+S18_4522,1904 Buick Runabout,S32_3207,1950's Chicago Surface Lines Streetcar,4,25,26,0.1600,0.1538
+S18_4668,1939 Cadillac Limousine,S24_2840,1958 Chevy Corvette Limited Edition,4,26,27,0.1538,0.1481
+S18_4721,1957 Corvette Convertible,S24_1578,1997 BMW R 1100 S,4,27,27,0.1481,0.1481
+S24_1046,1970 Chevy Chevelle SS 454,S24_2972,1982 Lamborghini Diablo,4,22,25,0.1818,0.1600
+S24_1046,1970 Chevy Chevelle SS 454,S24_3856,1956 Porsche 356A Coupe,4,22,26,0.1818,0.1538
+S24_1444,1970 Dodge Coronet,S700_2824,1982 Camaro Z28,4,27,26,0.1481,0.1538
+S24_1578,1997 BMW R 1100 S,S24_4620,1961 Chevrolet Impala,4,27,27,0.1481,0.1481
+S24_1578,1997 BMW R 1100 S,S32_4289,1928 Ford Phaeton Deluxe,4,27,25,0.1481,0.1600
+S24_1578,1997 BMW R 1100 S,S50_1341,1930 Buick Marquette Phaeton,4,27,25,0.1481,0.1600
+S24_1578,1997 BMW R 1100 S,S700_1691,American Airlines: B767-300,4,27,25,0.1481,0.1600
+S24_1578,1997 BMW R 1100 S,S700_3167,F/A 18 Hornet 1/72,4,27,24,0.1481,0.1667
+S24_1628,1966 Shelby Cobra 427 S/C,S24_1937,1939 Chevrolet Deluxe Coupe,4,22,26,0.1818,0.1538
+S24_1785,1928 British Royal Navy Airplane,S72_1253,Boeing X-32A JSF,4,24,24,0.1667,0.1667
+S24_2000,1960 BSA Gold Star DBD34,S32_4485,1974 Ducati 350 Mk3 Desmo,4,28,27,0.1429,0.1481
+S24_2000,1960 BSA Gold Star DBD34,S50_4713,2002 Yamaha YZR M1,4,28,27,0.1429,0.1481
+S24_2300,1962 Volkswagen Microbus,S32_3207,1950's Chicago Surface Lines Streetcar,4,26,26,0.1538,0.1538
+S24_2360,1982 Ducati 900 Monster,S32_1374,1997 BMW F650 ST,4,27,26,0.1481,0.1538
+S24_2841,1900s Vintage Bi-Plane,S24_4278,1900s Vintage Tri-Plane,4,24,25,0.1667,0.1600
+S24_2972,1982 Lamborghini Diablo,S24_3432,2002 Chevy Corvette,4,25,23,0.1600,0.1739
+S24_2972,1982 Lamborghini Diablo,S32_4485,1974 Ducati 350 Mk3 Desmo,4,25,27,0.1600,0.1481
+S24_3151,1912 Ford Model T Delivery Wagon,S24_3420,1937 Horch 930V Limousine,4,24,24,0.1667,0.1667
+S24_3151,1912 Ford Model T Delivery Wagon,S24_3949,Corsair F4U ( Bird Cage),4,24,25,0.1667,0.1600
+S24_3151,1912 Ford Model T Delivery Wagon,S700_4002,American Airlines: MD-11S,4,24,25,0.1667,0.1600
+S24_3420,1937 Horch 930V Limousine,S700_1138,The Schooner Bluenose,4,24,24,0.1667,0.1667
+S24_3420,1937 Horch 930V Limousine,S700_2834,ATA: B757-300,4,24,26,0.1667,0.1538
+S24_3432,2002 Chevy Corvette,S24_3856,1956 Porsche 356A Coupe,4,23,26,0.1739,0.1538
+S24_3816,1940 Ford Delivery Sedan,S700_1938,The Mayflower,4,24,23,0.1667,0.1739
+S24_3816,1940 Ford Delivery Sedan,S700_3167,F/A 18 Hornet 1/72,4,24,24,0.1667,0.1667
+S24_3856,1956 Porsche 356A Coupe,S50_4713,2002 Yamaha YZR M1,4,26,27,0.1538,0.1481
+S24_3949,Corsair F4U ( Bird Cage),S700_1138,The Schooner Bluenose,4,25,24,0.1600,0.1667
+S24_4048,1992 Porsche Cayenne Turbo Silver,S32_1268,1980’s GM Manhattan Express,4,26,26,0.1538,0.1538
+S24_4278,1900s Vintage Tri-Plane,S700_2047,HMS Bounty,4,25,24,0.1600,0.1667
+S32_2509,1954 Greyhound Scenicruiser,S32_3522,1996 Peterbilt 379 Stake Bed with Outrigger,4,27,26,0.1481,0.1538
+S32_4289,1928 Ford Phaeton Deluxe,S72_1253,Boeing X-32A JSF,4,25,24,0.1600,0.1667
+S50_1514,1962 City of Detroit Streetcar,S700_2610,The USS Constitution Ship,4,26,22,0.1538,0.1818
+S700_1138,The Schooner Bluenose,S700_4002,American Airlines: MD-11S,4,24,25,0.1667,0.1600
+S700_2047,HMS Bounty,S700_2834,ATA: B757-300,4,24,26,0.1667,0.1538
+S700_2047,HMS Bounty,S700_3505,The Titanic,4,24,22,0.1667,0.1818
+S700_2047,HMS Bounty,S700_3962,The Queen Mary,4,24,22,0.1667,0.1818
+S700_2047,HMS Bounty,S72_3212,Pont Yacht,4,24,22,0.1667,0.1818
+S700_3505,The Titanic,S72_1253,Boeing X-32A JSF,4,22,24,0.1818,0.1667
+S700_3962,The Queen Mary,S72_1253,Boeing X-32A JSF,4,22,24,0.1818,0.1667
+S72_1253,Boeing X-32A JSF,S72_3212,Pont Yacht,4,24,22,0.1667,0.1818
+S10_1678,1969 Harley Davidson Ultimate Chopper,S12_3380,1968 Dodge Charger,3,27,26,0.1111,0.1154
+S10_1678,1969 Harley Davidson Ultimate Chopper,S12_4675,1969 Dodge Charger,3,27,26,0.1111,0.1154
+S10_1678,1969 Harley Davidson Ultimate Chopper,S24_3949,Corsair F4U ( Bird Cage),3,27,25,0.1111,0.1200
+S10_1678,1969 Harley Davidson Ultimate Chopper,S700_4002,American Airlines: MD-11S,3,27,25,0.1111,0.1200
+S10_2016,1996 Moto Guzzi 1100i,S12_1099,1968 Ford Mustang,3,27,26,0.1111,0.1154
+S10_2016,1996 Moto Guzzi 1100i,S12_3990,1970 Plymouth Hemi Cuda,3,27,26,0.1111,0.1154
+S10_2016,1996 Moto Guzzi 1100i,S18_3278,1969 Dodge Super Bee,3,27,27,0.1111,0.1111
+S10_2016,1996 Moto Guzzi 1100i,S72_1253,Boeing X-32A JSF,3,27,24,0.1111,0.1250
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S12_1099,1968 Ford Mustang,3,27,26,0.1111,0.1154
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S12_3990,1970 Plymouth Hemi Cuda,3,27,26,0.1111,0.1154
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S18_3278,1969 Dodge Super Bee,3,27,27,0.1111,0.1111
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S18_4721,1957 Corvette Convertible,3,27,27,0.1111,0.1111
+S10_4698,2003 Harley-Davidson Eagle Drag Bike,S24_4620,1961 Chevrolet Impala,3,27,27,0.1111,0.1111
+S10_4757,1972 Alfa Romeo GTA,S12_3891,1969 Ford Falcon,3,25,26,0.1200,0.1154
+S10_4757,1972 Alfa Romeo GTA,S18_3259,Collectable Wooden Train,3,25,24,0.1200,0.1250
+S10_4757,1972 Alfa Romeo GTA,S32_3207,1950's Chicago Surface Lines Streetcar,3,25,26,0.1200,0.1154
+S10_4757,1972 Alfa Romeo GTA,S700_3167,F/A 18 Hornet 1/72,3,25,24,0.1200,0.1250
+S10_4962,1962 LanciaA Delta 16V,S18_2238,1998 Chrysler Plymouth Prowler,3,25,27,0.1200,0.1111
+S10_4962,1962 LanciaA Delta 16V,S24_1444,1970 Dodge Coronet,3,25,27,0.1200,0.1111
+S10_4962,1962 LanciaA Delta 16V,S24_4258,1936 Chrysler Airflow,3,25,27,0.1200,0.1111
+S10_4962,1962 LanciaA Delta 16V,S50_1392,Diamond T620 Semi-Skirted Tanker,3,25,27,0.1200,0.1111
+S12_1099,1968 Ford Mustang,S18_1589,1965 Aston Martin DB5,3,26,22,0.1154,0.1364
+S12_1099,1968 Ford Mustang,S32_1374,1997 BMW F650 ST,3,26,26,0.1154,0.1154
+S12_1108,2001 Ferrari Enzo,S32_1268,1980’s GM Manhattan Express,3,26,26,0.1154,0.1154
+S12_1666,1958 Setra Bus,S18_1342,1937 Lincoln Berline,3,26,27,0.1154,0.1111
+S12_1666,1958 Setra Bus,S18_2795,1928 Mercedes-Benz SSK,3,26,26,0.1154,0.1154
+S12_1666,1958 Setra Bus,S24_1937,1939 Chevrolet Deluxe Coupe,3,26,26,0.1154,0.1154
+S12_1666,1958 Setra Bus,S24_2022,1938 Cadillac V-16 Presidential Limousine,3,26,26,0.1154,0.1154
+S12_1666,1958 Setra Bus,S32_2509,1954 Greyhound Scenicruiser,3,26,27,0.1154,0.1111
+S12_2823,2002 Suzuki XREO,S12_4675,1969 Dodge Charger,3,27,26,0.1111,0.1154
+S12_2823,2002 Suzuki XREO,S24_4278,1900s Vintage Tri-Plane,3,27,25,0.1111,0.1200
+S12_3148,1969 Corvair Monza,S32_2509,1954 Greyhound Scenicruiser,3,26,27,0.1154,0.1111
+S12_3148,1969 Corvair Monza,S700_2610,The USS Constitution Ship,3,26,22,0.1154,0.1364
+S12_3380,1968 Dodge Charger,S18_2625,1936 Harley Davidson El Knucklehead,3,26,27,0.1154,0.1111
+S12_3380,1968 Dodge Charger,S24_1578,1997 BMW R 1100 S,3,26,27,0.1154,0.1111
+S12_3380,1968 Dodge Charger,S24_1628,1966 Shelby Cobra 427 S/C,3,26,22,0.1154,0.1364
+S12_3891,1969 Ford Falcon,S18_2319,1964 Mercedes Tour Bus,3,26,26,0.1154,0.1154
+S12_3891,1969 Ford Falcon,S18_3232,1992 Ferrari 360 Spider red,3,26,50,0.1154,0.0600
+S12_3990,1970 Plymouth Hemi Cuda,S18_1589,1965 Aston Martin DB5,3,26,22,0.1154,0.1364
+S12_4473,1957 Chevy Pickup,S18_3259,Collectable Wooden Train,3,27,24,0.1111,0.1250
+S12_4675,1969 Dodge Charger,S18_2625,1936 Harley Davidson El Knucklehead,3,26,27,0.1154,0.1111
+S12_4675,1969 Dodge Charger,S24_1046,1970 Chevy Chevelle SS 454,3,26,22,0.1154,0.1364
+S12_4675,1969 Dodge Charger,S24_1578,1997 BMW R 1100 S,3,26,27,0.1154,0.1111
+S12_4675,1969 Dodge Charger,S24_2766,1949 Jaguar XK 120,3,26,23,0.1154,0.1304
+S12_4675,1969 Dodge Charger,S24_3191,1969 Chevrolet Camaro Z28,3,26,23,0.1154,0.1304
+S12_4675,1969 Dodge Charger,S24_3432,2002 Chevy Corvette,3,26,23,0.1154,0.1304
+S12_4675,1969 Dodge Charger,S32_4485,1974 Ducati 350 Mk3 Desmo,3,26,27,0.1154,0.1111
+S12_4675,1969 Dodge Charger,S50_4713,2002 Yamaha YZR M1,3,26,27,0.1154,0.1111
+S18_1129,1993 Mazda RX-7,S18_2325,1932 Model A Ford J-Coupe,3,25,26,0.1200,0.1154
+S18_1129,1993 Mazda RX-7,S18_4933,1957 Ford Thunderbird,3,25,21,0.1200,0.1429
+S18_1129,1993 Mazda RX-7,S32_4485,1974 Ducati 350 Mk3 Desmo,3,25,27,0.1200,0.1111
+S18_1342,1937 Lincoln Berline,S18_4668,1939 Cadillac Limousine,3,27,26,0.1111,0.1154
+S18_1342,1937 Lincoln Berline,S24_1046,1970 Chevy Chevelle SS 454,3,27,22,0.1111,0.1364
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_2766,1949 Jaguar XK 120,3,27,23,0.1111,0.1304
+S18_1367,1936 Mercedes-Benz 500K Special Roadster,S24_3191,1969 Chevrolet Camaro Z28,3,27,23,0.1111,0.1304
+S18_1589,1965 Aston Martin DB5,S18_2325,1932 Model A Ford J-Coupe,3,22,26,0.1364,0.1154
+S18_1589,1965 Aston Martin DB5,S24_3969,1936 Mercedes Benz 500k Roadster,3,22,24,0.1364,0.1250
+S18_1589,1965 Aston Martin DB5,S24_4620,1961 Chevrolet Impala,3,22,27,0.1364,0.1111
+S18_1589,1965 Aston Martin DB5,S32_2206,1982 Ducati 996 R,3,22,27,0.1364,0.1111
+S18_1662,1980s Black Hawk Helicopter,S24_2000,1960 BSA Gold Star DBD34,3,24,28,0.1250,0.1071
+S18_1662,1980s Black Hawk Helicopter,S32_1374,1997 BMW F650 ST,3,24,26,0.1250,0.1154
+S18_1662,1980s Black Hawk Helicopter,S700_3505,The Titanic,3,24,22,0.1250,0.1364
+S18_1662,1980s Black Hawk Helicopter,S700_3962,The Queen Mary,3,24,22,0.1250,0.1364
+S18_1662,1980s Black Hawk Helicopter,S72_3212,Pont Yacht,3,24,22,0.1250,0.1364
+S18_1749,1917 Grand Touring Sedan,S18_2949,1913 Ford Model T Speedster,3,22,27,0.1364,0.1111
+S18_1749,1917 Grand Touring Sedan,S18_3685,1948 Porsche Type 356 Roadster,3,22,22,0.1364,0.1364
+S18_1889,1948 Porsche 356-A Roadster,S18_2625,1936 Harley Davidson El Knucklehead,3,26,27,0.1154,0.1111
+S18_1889,1948 Porsche 356-A Roadster,S24_1046,1970 Chevy Chevelle SS 454,3,26,22,0.1154,0.1364
+S18_1889,1948 Porsche 356-A Roadster,S24_1578,1997 BMW R 1100 S,3,26,27,0.1154,0.1111
+S18_1889,1948 Porsche 356-A Roadster,S24_2360,1982 Ducati 900 Monster,3,26,27,0.1154,0.1111
+S18_1889,1948 Porsche 356-A Roadster,S24_2766,1949 Jaguar XK 120,3,26,23,0.1154,0.1304
+S18_1889,1948 Porsche 356-A Roadster,S24_3191,1969 Chevrolet Camaro Z28,3,26,23,0.1154,0.1304
+S18_1889,1948 Porsche 356-A Roadster,S24_3432,2002 Chevy Corvette,3,26,23,0.1154,0.1304
+S18_1984,1995 Honda Civic,S18_2325,1932 Model A Ford J-Coupe,3,25,26,0.1200,0.1154
+S18_1984,1995 Honda Civic,S18_4933,1957 Ford Thunderbird,3,25,21,0.1200,0.1429
+S18_1984,1995 Honda Civic,S50_4713,2002 Yamaha YZR M1,3,25,27,0.1200,0.1111
+S18_2238,1998 Chrysler Plymouth Prowler,S18_3140,1903 Ford Model A,3,27,24,0.1111,0.1250
+S18_2248,1911 Ford Town Car,S18_2870,1999 Indy 500 Monte Carlo SS,3,22,23,0.1364,0.1304
+S18_2248,1911 Ford Town Car,S18_2949,1913 Ford Model T Speedster,3,22,27,0.1364,0.1111
+S18_2319,1964 Mercedes Tour Bus,S24_4258,1936 Chrysler Airflow,3,26,27,0.1154,0.1111
+S18_2432,1926 Ford Fire Engine,S32_3207,1950's Chicago Surface Lines Streetcar,3,26,26,0.1154,0.1154
+S18_2581,P-51-D Mustang,S18_3029,1999 Yamaha Speed Boat,3,24,22,0.1250,0.1364
+S18_2581,P-51-D Mustang,S18_3856,1941 Chevrolet Special Deluxe Cabriolet,3,24,24,0.1250,0.1250
+S18_2581,P-51-D Mustang,S700_2047,HMS Bounty,3,24,24,0.1250,0.1250
+S18_2581,P-51-D Mustang,S72_1253,Boeing X-32A JSF,3,24,24,0.1250,0.1250
+S18_2625,1936 Harley Davidson El Knucklehead,S18_3278,1969 Dodge Super Bee,3,27,27,0.1111,0.1111
+S18_2870,1999 Indy 500 Monte Carlo SS,S24_4620,1961 Chevrolet Impala,3,23,27,0.1304,0.1111
+S18_2949,1913 Ford Model T Speedster,S24_2300,1962 Volkswagen Microbus,3,27,26,0.1111,0.1154
+S18_2949,1913 Ford Model T Speedster,S24_3969,1936 Mercedes Benz 500k Roadster,3,27,24,0.1111,0.1250
+S18_2957,1934 Ford V8 Coupe,S18_4933,1957 Ford Thunderbird,3,27,21,0.1111,0.1429
+S18_2957,1934 Ford V8 Coupe,S24_2300,1962 Volkswagen Microbus,3,27,26,0.1111,0.1154
+S18_2957,1934 Ford V8 Coupe,S32_1268,1980’s GM Manhattan Express,3,27,26,0.1111,0.1154
+S18_3029,1999 Yamaha Speed Boat,S18_3140,1903 Ford Model A,3,22,24,0.1364,0.1250
+S18_3029,1999 Yamaha Speed Boat,S18_3259,Collectable Wooden Train,3,22,24,0.1364,0.1250
+S18_3029,1999 Yamaha Speed Boat,S32_4289,1928 Ford Phaeton Deluxe,3,22,25,0.1364,0.1200
+S18_3029,1999 Yamaha Speed Boat,S700_1938,The Mayflower,3,22,23,0.1364,0.1304
+S18_3136,18th Century Vintage Horse Carriage,S18_4933,1957 Ford Thunderbird,3,27,21,0.1111,0.1429
+S18_3136,18th Century Vintage Horse Carriage,S24_2300,1962 Volkswagen Microbus,3,27,26,0.1111,0.1154
+S18_3232,1992 Ferrari 360 Spider red,S18_3782,1957 Vespa GS150,3,50,27,0.0600,0.1111
+S18_3232,1992 Ferrari 360 Spider red,S32_2206,1982 Ducati 996 R,3,50,27,0.0600,0.1111
+S18_3259,Collectable Wooden Train,S24_2840,1958 Chevy Corvette Limited Edition,3,24,27,0.1250,0.1111
+S18_3278,1969 Dodge Super Bee,S24_2000,1960 BSA Gold Star DBD34,3,27,28,0.1111,0.1071
+S18_3320,1917 Maxwell Touring Car,S24_2300,1962 Volkswagen Microbus,3,27,26,0.1111,0.1154
+S18_3320,1917 Maxwell Touring Car,S24_2887,1952 Citroen-15CV,3,27,22,0.1111,0.1364
+S18_3320,1917 Maxwell Touring Car,S32_1268,1980’s GM Manhattan Express,3,27,26,0.1111,0.1154
+S18_3685,1948 Porsche Type 356 Roadster,S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,3,22,22,0.1364,0.1364
+S18_3685,1948 Porsche Type 356 Roadster,S24_4620,1961 Chevrolet Impala,3,22,27,0.1364,0.1111
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S24_4278,1900s Vintage Tri-Plane,3,24,25,0.1250,0.1200
+S18_3856,1941 Chevrolet Special Deluxe Cabriolet,S700_2834,ATA: B757-300,3,24,26,0.1250,0.1154
+S18_4027,1970 Triumph Spitfire,S24_3151,1912 Ford Model T Delivery Wagon,3,26,24,0.1154,0.1250
+S18_4027,1970 Triumph Spitfire,S32_1268,1980’s GM Manhattan Express,3,26,26,0.1154,0.1154
+S18_4027,1970 Triumph Spitfire,S700_1138,The Schooner Bluenose,3,26,24,0.1154,0.1250
+S18_4409,1932 Alfa Romeo 8C2300 Spider Sport,S24_4258,1936 Chrysler Airflow,3,22,27,0.1364,0.1111
+S18_4600,1940s Ford truck,S24_1444,1970 Dodge Coronet,3,25,27,0.1200,0.1111
+S18_4600,1940s Ford truck,S50_1392,Diamond T620 Semi-Skirted Tanker,3,25,27,0.1200,0.1111
+S24_1578,1997 BMW R 1100 S,S24_3949,Corsair F4U ( Bird Cage),3,27,25,0.1111,0.1200
+S24_1578,1997 BMW R 1100 S,S700_2466,America West Airlines B757-200,3,27,25,0.1111,0.1200
+S24_1578,1997 BMW R 1100 S,S700_4002,American Airlines: MD-11S,3,27,25,0.1111,0.1200
+S24_1785,1928 British Royal Navy Airplane,S24_3816,1940 Ford Delivery Sedan,3,24,24,0.1250,0.1250
+S24_1785,1928 British Royal Navy Airplane,S700_2610,The USS Constitution Ship,3,24,22,0.1250,0.1364
+S24_2000,1960 BSA Gold Star DBD34,S32_2206,1982 Ducati 996 R,3,28,27,0.1071,0.1111
+S24_2011,18th century schooner,S32_3207,1950's Chicago Surface Lines Streetcar,3,24,26,0.1250,0.1154
+S24_2360,1982 Ducati 900 Monster,S24_2972,1982 Lamborghini Diablo,3,27,25,0.1111,0.1200
+S24_2360,1982 Ducati 900 Monster,S700_2834,ATA: B757-300,3,27,26,0.1111,0.1154
+S24_2766,1949 Jaguar XK 120,S24_2972,1982 Lamborghini Diablo,3,23,25,0.1304,0.1200
+S24_2766,1949 Jaguar XK 120,S24_3856,1956 Porsche 356A Coupe,3,23,26,0.1304,0.1154
+S24_2841,1900s Vintage Bi-Plane,S700_2834,ATA: B757-300,3,24,26,0.1250,0.1154
+S24_2841,1900s Vintage Bi-Plane,S700_3505,The Titanic,3,24,22,0.1250,0.1364
+S24_2841,1900s Vintage Bi-Plane,S700_3962,The Queen Mary,3,24,22,0.1250,0.1364
+S24_2841,1900s Vintage Bi-Plane,S72_3212,Pont Yacht,3,24,22,0.1250,0.1364
+S24_2972,1982 Lamborghini Diablo,S24_3191,1969 Chevrolet Camaro Z28,3,25,23,0.1200,0.1304
+S24_2972,1982 Lamborghini Diablo,S50_4713,2002 Yamaha YZR M1,3,25,27,0.1200,0.1111
+S24_3151,1912 Ford Model T Delivery Wagon,S32_3207,1950's Chicago Surface Lines Streetcar,3,24,26,0.1250,0.1154
+S24_3191,1969 Chevrolet Camaro Z28,S24_3856,1956 Porsche 356A Coupe,3,23,26,0.1304,0.1154
+S24_3816,1940 Ford Delivery Sedan,S50_1341,1930 Buick Marquette Phaeton,3,24,25,0.1250,0.1200
+S24_3816,1940 Ford Delivery Sedan,S700_1691,American Airlines: B767-300,3,24,25,0.1250,0.1200
+S24_4278,1900s Vintage Tri-Plane,S72_1253,Boeing X-32A JSF,3,25,24,0.1200,0.1250
+S32_1268,1980’s GM Manhattan Express,S32_3207,1950's Chicago Surface Lines Streetcar,3,26,26,0.1154,0.1154
+S32_1374,1997 BMW F650 ST,S32_4485,1974 Ducati 350 Mk3 Desmo,3,26,27,0.1154,0.1111
+S32_1374,1997 BMW F650 ST,S50_4713,2002 Yamaha YZR M1,3,26,27,0.1154,0.1111
+S32_3207,1950's Chicago Surface Lines Streetcar,S700_1138,The Schooner Bluenose,3,26,24,0.1154,0.1250
+S32_3207,1950's Chicago Surface Lines Streetcar,S700_3505,The Titanic,3,26,22,0.1154,0.1364
+S32_3207,1950's Chicago Surface Lines Streetcar,S700_3962,The Queen Mary,3,26,22,0.1154,0.1364
+S32_3207,1950's Chicago Surface Lines Streetcar,S72_3212,Pont Yacht,3,26,22,0.1154,0.1364
+S32_4485,1974 Ducati 350 Mk3 Desmo,S700_2834,ATA: B757-300,3,27,26,0.1111,0.1154
+S50_1392,Diamond T620 Semi-Skirted Tanker,S700_1938,The Mayflower,3,27,23,0.1111,0.1304
+S50_4713,2002 Yamaha YZR M1,S700_2834,ATA: B757-300,3,27,26,0.1111,0.1154
+S700_2466,America West Airlines B757-200,S700_2610,The USS Constitution Ship,3,25,22,0.1200,0.1364
+S700_2834,ATA: B757-300,S72_1253,Boeing X-32A JSF,3,26,24,0.1154,0.1250
