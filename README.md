@@ -1,6 +1,6 @@
 # Customers and Products Analysis Using SQL
 
-[![MySQL 8.4.8](images/badges/mysql.svg)](sql/) [![Power BI Desktop](images/badges/power-bi.svg)](powerbi/Customers%20and%20Products.pbix) [![Dataset ClassicModels](images/badges/dataset.svg)](data/raw/classicmodels.sql)
+[![MySQL 8.4.8](images/badges/mysql.svg)](sql/) [![Power BI Desktop](images/badges/power-bi.svg)](powerbi/Customers%20and%20Products.pbix) [![Dataset: ClassicModels](images/badges/dataset.svg)](data/raw/classicmodels.sql)
 
 Which products should ClassicModels promote, and where? **Classic Cars in the US** stand out. The line accounted for **40.9% of sales** worldwide, and US customers bought a third of it.
 
